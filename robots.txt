@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jackman993.github.io/paperdeck/sitemap.xml

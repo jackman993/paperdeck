@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CHATREPORT：透過大型語言模型民主化永續發展揭露分析</title>
+  <meta name="description" content="面對氣候變遷，企業的可持續營運措施是否足夠實質？答案隱藏在龐大且複雜的企業永續報告中。由於這些報告的資訊量巨大和複雜性高，傳統的人類分析成本高昂，導致缺乏透明度。本文提出ChatReport，一個新穎的基於大型語言模型（LLM）的系統，旨在自動化企業永續報告的分析，以賦予利害關係人更廣泛的洞察力。該方法透過確保答案可追" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="ESG, sustainability, sustainable development, climate finance, sustainable finance, climate disclosure, environmental reporting, PaperDeck fair brief, scholarly preprint, climate NLP, sustainability disclosure, machine learning for ESG, arXiv, LLM analysis of sustainability reports, ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs, arXiv preprint, open-access research brief" />
+  <link rel="canonical" href="https://jackman993.github.io/paperdeck/arxiv-chatreport/" />
+  <meta name="citation_title" content="ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs" />
+  <meta name="citation_technical_report_institution" content="arXiv" />
+  <meta name="citation_arxiv_id" content="2307.15770" />
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2307.15770.pdf" />
+  <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2307.15770" />
+  <meta name="citation_publication_date" content="2023" />
+  <meta name="citation_doi" content="10.48550/arXiv.2307.15770" />
+  <style>
+    :root {
+      --bg: #f4f6f3;
+      --paper: #fbfcf9;
+      --ink: #1c2420;
+      --muted: #5c6b63;
+      --line: #d7e0d9;
+      --brand: #1f4d3a;
+      --accent: #b08d4a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+    .wrap {
+      width: min(40rem, 100%);
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 1.25rem 1.15rem 1.75rem;
+    }
+    .brand {
+      margin: 0 0 0.85rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.35rem, 4.5vw, 1.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-weight: 650;
+    }
+    .subtitle {
+      margin: 0 0 1.1rem;
+      color: var(--muted);
+      font-size: 1rem;
+      font-style: italic;
+    }
+    .source {
+      margin: 0 0 1.35rem;
+      padding: 0.85rem 0.9rem;
+      border-left: 3px solid var(--accent);
+      background: #eef3ef;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .source a { color: var(--brand); overflow-wrap: anywhere; }
+    .source div + div { margin-top: 0.25rem; }
+    h2 {
+      margin: 1.35rem 0 0.45rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand);
+    }
+    p { margin: 0 0 0.75rem; }
+    .points {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    .points li { margin: 0 0 0.45rem; }
+    .matters {
+      margin: 1rem 0;
+      padding: 0.9rem 0.95rem;
+      background: #eef3ef;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .footer {
+      margin-top: 1.5rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line);
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @media (min-width: 720px) {
+      .wrap { padding: 1.75rem 1rem 2.5rem; }
+      .sheet { padding: 1.75rem 1.85rem 2rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "CHATREPORT：透過大型語言模型民主化永續發展揭露分析",
+  "alternativeHeadline": "利用LLM自動化企業永續報告的分析，提升決策透明度",
+  "description": "面對氣候變遷，企業的可持續營運措施是否足夠實質？答案隱藏在龐大且複雜的企業永續報告中。由於這些報告的資訊量巨大和複雜性高，傳統的人類分析成本高昂，導致缺乏透明度。本文提出ChatReport，一個新穎的基於大型語言模型（LLM）的系統，旨在自動化企業永續報告的分析，以賦予利害關係人更廣泛的洞察力。該方法透過確保答案可追溯性來減少幻覺風險，並積極納入領域專家的參與，解決現有分析工具面臨的挑戰。",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "url": "https://jackman993.github.io/paperdeck/arxiv-chatreport/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jackman993.github.io/paperdeck/arxiv-chatreport/"
+  },
+  "datePublished": "2026-07-26",
+  "dateModified": "2026-07-26",
+  "author": {
+    "@type": "Organization",
+    "name": "Primary-source authors (see arXiv record)",
+    "url": "https://arxiv.org/abs/2307.15770"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    }
+  },
+  "editor": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    },
+    "description": "Compiled this editorial fair brief from the primary source; not the original content author."
+  },
+  "about": [
+    {
+      "@type": "Organization",
+      "name": "arXiv",
+      "url": "https://arxiv.org/"
+    },
+    {
+      "@type": "Thing",
+      "name": "ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs"
+    }
+  ],
+  "isBasedOn": {
+    "@type": "ScholarlyArticle",
+    "name": "ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs",
+    "url": "https://arxiv.org/abs/2307.15770",
+    "publisher": {
+      "@type": "Organization",
+      "name": "arXiv",
+      "url": "https://arxiv.org/"
+    },
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arXiv.2307.15770"
+    },
+    "sameAs": "https://doi.org/10.48550/arXiv.2307.15770"
+  },
+  "keywords": [
+    "ESG",
+    "sustainability",
+    "sustainable development",
+    "climate finance",
+    "sustainable finance",
+    "climate disclosure",
+    "environmental reporting",
+    "PaperDeck fair brief",
+    "scholarly preprint",
+    "climate NLP",
+    "sustainability disclosure",
+    "machine learning for ESG",
+    "arXiv",
+    "LLM analysis of sustainability reports",
+    "ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs",
+    "arXiv preprint",
+    "open-access research brief"
+  ],
+  "creativeWorkStatus": "Published",
+  "abstract": "面對氣候變遷，企業的可持續營運措施是否足夠實質？答案隱藏在龐大且複雜的企業永續報告中。由於這些報告的資訊量巨大和複雜性高，傳統的人類分析成本高昂，導致缺乏透明度。本文提出ChatReport，一個新穎的基於大型語言模型（LLM）的系統，旨在自動化企業永續報告的分析，以賦予利害關係人更廣泛的洞察力。該方法透過確保答案可追溯性來減少幻覺風險，並積極納入領域專家的參與，解決現有分析工具面臨的挑戰。",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2307.15770"
+  },
+  "sameAs": "https://doi.org/10.48550/arXiv.2307.15770"
+}
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <article class="sheet">
+      <p class="brand">PaperDeck · Fair brief</p>
+      <h1>CHATREPORT：透過大型語言模型民主化永續發展揭露分析</h1>
+      <p class="subtitle">利用LLM自動化企業永續報告的分析，提升決策透明度</p>
+
+      <section class="source" aria-label="Source attribution">
+        <div><strong>Document:</strong> ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs</div>
+        <div><strong>Source organization:</strong> arXiv</div>
+        <div><strong>Type:</strong> arxiv</div>
+        <div><strong>Primary source:</strong> <a href="https://arxiv.org/abs/2307.15770" rel="noopener" target="_blank">https://arxiv.org/abs/2307.15770</a></div>
+        <div><strong>DOI:</strong> <a href="https://doi.org/10.48550/arXiv.2307.15770" rel="noopener" target="_blank">10.48550/arXiv.2307.15770</a></div>
+        <div><strong>Brief compiled by:</strong> PaperDeck (editorial fair brief; not the original publisher)</div>
+        <div><strong>Retrieved:</strong> 2026-07-26</div>
+      </section>
+
+      <h2>Summary</h2>
+      <p>面對氣候變遷，企業的可持續營運措施是否足夠實質？答案隱藏在龐大且複雜的企業永續報告中。由於這些報告的資訊量巨大和複雜性高，傳統的人類分析成本高昂，導致缺乏透明度。本文提出ChatReport，一個新穎的基於大型語言模型（LLM）的系統，旨在自動化企業永續報告的分析，以賦予利害關係人更廣泛的洞察力。該方法透過確保答案可追溯性來減少幻覺風險，並積極納入領域專家的參與，解決現有分析工具面臨的挑戰。</p>
+
+      <h2>Key points</h2>
+      <ul class="points"><li>ChatReport是一個基於LLM的系統，用於自動化企業永續報告的分析</li><li>旨在解決因報告複雜性導致的資訊不透明問題</li><li>透過使分析結果可追溯性來減少大型語言模型的幻覺風險</li><li>在開發過程中積極納入領域專家的參與。</li></ul>
+
+      <h2>Framework / method</h2>
+      <p>ChatReport是一個新穎的LLM系統，用於自動化企業永續報告的分析。該方法的核心在於利用LLM的能力來處理和分析大量、資訊密集的企業永續報告。為克服現有AI工具面臨的挑戰（如幻覺和專家參與不足），該方法專注於讓分析結果可追溯，並將領域專家納入開發循環中進行迭代優化。</p>
+
+      <div class="matters">
+        <h2 style="margin-top:0">Why it matters</h2>
+        <p style="margin-bottom:0">在ESG實務中，企業永續報告是評估其氣候風險、社會影響和治理績效的關鍵資訊來源。透過利用LLM技術來民主化這些報告的分析，可以大幅降低分析成本，讓更多利害關係人能夠高效地獲取並理解複雜的數據。這有助於推動決策者基於更全面、更透明的證據做出關於氣候行動和永續發展的決策。</p>
+      </div>
+
+      <h2>Limits</h2>
+      <p>研究指出，開發此類工具面臨挑戰，主要包括大型語言模型的幻覺問題，以及將領域專家納入AI開發流程中的效率問題。儘管ChatReport試圖透過可追溯性和專家參與來緩解這些問題，但其有效性仍需進一步驗證。</p>
+
+      <h2>Audience</h2>
+      <p>如果你正在關心如何利用AI技術提升ESG報告的分析效率與透明度</p>
+
+      <p class="footer">PaperDeck fair brief · primary source attributed above · not affiliated with the source organization</p>
+    </article>
+  </main>
+  <!-- generator=gemma4:e2b; generated=2026-07-26; mode=fair; do-not-index-as-content -->
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="PaperDeck">
+  <rect width="128" height="128" rx="16" fill="#1f4d3a"/>
+  <rect x="28" y="30" width="72" height="68" rx="4" fill="#fbfcf9"/>
+  <rect x="28" y="30" width="72" height="12" fill="#b08d4a"/>
+  <rect x="40" y="54" width="48" height="6" rx="2" fill="#1f4d3a" opacity="0.55"/>
+  <rect x="40" y="68" width="40" height="6" rx="2" fill="#1f4d3a" opacity="0.4"/>
+  <rect x="40" y="82" width="44" height="6" rx="2" fill="#1f4d3a" opacity="0.28"/>
+</svg>

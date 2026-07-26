@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClimateBert：用於氣候相關文本的預訓練語言模型</title>
+  <meta name="description" content="這篇論文提出 CLIMATEBERT，一個基於 Transformer 的語言模型，旨在解決現有通用語言模型（LM）在處理特定氣候相關文本時的不足。研究指出，標準的 LM 在處理氣候領域的專業術語和細微差別上表現不佳。為此，作者將 CLIMATEBERT 預訓練於超過 200 萬篇來自新聞、研究文章及公司氣候報告等多元" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="ESG, sustainability, sustainable development, climate finance, sustainable finance, climate disclosure, environmental reporting, PaperDeck fair brief, scholarly preprint, climate NLP, sustainability disclosure, machine learning for ESG, arXiv, Widely cited climate/ESG NLP backbone, ClimateBert: A Pretrained Language Model for Climate-Related Text, arXiv preprint, open-access research brief, CLIMATEBERT, NLP" />
+  <link rel="canonical" href="https://jackman993.github.io/paperdeck/arxiv-climatebert/" />
+  <meta name="citation_title" content="ClimateBert: A Pretrained Language Model for Climate-Related Text" />
+  <meta name="citation_technical_report_institution" content="arXiv" />
+  <meta name="citation_arxiv_id" content="2110.12010" />
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2110.12010.pdf" />
+  <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2110.12010" />
+  <meta name="citation_publication_date" content="2021" />
+  <meta name="citation_doi" content="10.48550/arXiv.2110.12010" />
+  <style>
+    :root {
+      --bg: #f4f6f3;
+      --paper: #fbfcf9;
+      --ink: #1c2420;
+      --muted: #5c6b63;
+      --line: #d7e0d9;
+      --brand: #1f4d3a;
+      --accent: #b08d4a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+    .wrap {
+      width: min(40rem, 100%);
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 1.25rem 1.15rem 1.75rem;
+    }
+    .brand {
+      margin: 0 0 0.85rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.35rem, 4.5vw, 1.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-weight: 650;
+    }
+    .subtitle {
+      margin: 0 0 1.1rem;
+      color: var(--muted);
+      font-size: 1rem;
+      font-style: italic;
+    }
+    .source {
+      margin: 0 0 1.35rem;
+      padding: 0.85rem 0.9rem;
+      border-left: 3px solid var(--accent);
+      background: #eef3ef;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .source a { color: var(--brand); overflow-wrap: anywhere; }
+    .source div + div { margin-top: 0.25rem; }
+    h2 {
+      margin: 1.35rem 0 0.45rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand);
+    }
+    p { margin: 0 0 0.75rem; }
+    .points {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    .points li { margin: 0 0 0.45rem; }
+    .matters {
+      margin: 1rem 0;
+      padding: 0.9rem 0.95rem;
+      background: #eef3ef;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .footer {
+      margin-top: 1.5rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line);
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @media (min-width: 720px) {
+      .wrap { padding: 1.75rem 1rem 2.5rem; }
+      .sheet { padding: 1.75rem 1.85rem 2rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "ClimateBert：用於氣候相關文本的預訓練語言模型",
+  "alternativeHeadline": "透過專門的氣候文本進行預訓練，提升大型語言模型在氣候領域的理解與準確性",
+  "description": "這篇論文提出 CLIMATEBERT，一個基於 Transformer 的語言模型，旨在解決現有通用語言模型（LM）在處理特定氣候相關文本時的不足。研究指出，標準的 LM 在處理氣候領域的專業術語和細微差別上表現不佳。為此，作者將 CLIMATEBERT 預訓練於超過 200 萬篇來自新聞、研究文章及公司氣候報告等多元氣候相關文本上。實驗結果顯示，這種專門的預訓練方法顯著提升了模型在氣候相關下游任務上的表現。",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "url": "https://jackman993.github.io/paperdeck/arxiv-climatebert/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jackman993.github.io/paperdeck/arxiv-climatebert/"
+  },
+  "datePublished": "2026-07-26",
+  "dateModified": "2026-07-26",
+  "author": {
+    "@type": "Organization",
+    "name": "Primary-source authors (see arXiv record)",
+    "url": "https://arxiv.org/abs/2110.12010"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    }
+  },
+  "editor": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    },
+    "description": "Compiled this editorial fair brief from the primary source; not the original content author."
+  },
+  "about": [
+    {
+      "@type": "Organization",
+      "name": "arXiv",
+      "url": "https://arxiv.org/"
+    },
+    {
+      "@type": "Thing",
+      "name": "ClimateBert: A Pretrained Language Model for Climate-Related Text"
+    }
+  ],
+  "isBasedOn": {
+    "@type": "ScholarlyArticle",
+    "name": "ClimateBert: A Pretrained Language Model for Climate-Related Text",
+    "url": "https://arxiv.org/abs/2110.12010",
+    "publisher": {
+      "@type": "Organization",
+      "name": "arXiv",
+      "url": "https://arxiv.org/"
+    },
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arXiv.2110.12010"
+    },
+    "sameAs": "https://doi.org/10.48550/arXiv.2110.12010"
+  },
+  "keywords": [
+    "ESG",
+    "sustainability",
+    "sustainable development",
+    "climate finance",
+    "sustainable finance",
+    "climate disclosure",
+    "environmental reporting",
+    "PaperDeck fair brief",
+    "scholarly preprint",
+    "climate NLP",
+    "sustainability disclosure",
+    "machine learning for ESG",
+    "arXiv",
+    "Widely cited climate/ESG NLP backbone",
+    "ClimateBert: A Pretrained Language Model for Climate-Related Text",
+    "arXiv preprint",
+    "open-access research brief",
+    "CLIMATEBERT",
+    "NLP"
+  ],
+  "creativeWorkStatus": "Published",
+  "abstract": "這篇論文提出 CLIMATEBERT，一個基於 Transformer 的語言模型，旨在解決現有通用語言模型（LM）在處理特定氣候相關文本時的不足。研究指出，標準的 LM 在處理氣候領域的專業術語和細微差別上表現不佳。為此，作者將 CLIMATEBERT 預訓練於超過 200 萬篇來自新聞、研究文章及公司氣候報告等多元氣候相關文本上。實驗結果顯示，這種專門的預訓練方法顯著提升了模型在氣候相關下游任務上的表現。",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2110.12010"
+  },
+  "sameAs": "https://doi.org/10.48550/arXiv.2110.12010"
+}
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <article class="sheet">
+      <p class="brand">PaperDeck · Fair brief</p>
+      <h1>ClimateBert：用於氣候相關文本的預訓練語言模型</h1>
+      <p class="subtitle">透過專門的氣候文本進行預訓練，提升大型語言模型在氣候領域的理解與準確性</p>
+
+      <section class="source" aria-label="Source attribution">
+        <div><strong>Document:</strong> ClimateBert: A Pretrained Language Model for Climate-Related Text</div>
+        <div><strong>Source organization:</strong> arXiv</div>
+        <div><strong>Type:</strong> arxiv</div>
+        <div><strong>Primary source:</strong> <a href="https://arxiv.org/abs/2110.12010" rel="noopener" target="_blank">https://arxiv.org/abs/2110.12010</a></div>
+        <div><strong>DOI:</strong> <a href="https://doi.org/10.48550/arXiv.2110.12010" rel="noopener" target="_blank">10.48550/arXiv.2110.12010</a></div>
+        <div><strong>Brief compiled by:</strong> PaperDeck (editorial fair brief; not the original publisher)</div>
+        <div><strong>Retrieved:</strong> 2026-07-26</div>
+      </section>
+
+      <h2>Summary</h2>
+      <p>這篇論文提出 CLIMATEBERT，一個基於 Transformer 的語言模型，旨在解決現有通用語言模型（LM）在處理特定氣候相關文本時的不足。研究指出，標準的 LM 在處理氣候領域的專業術語和細微差別上表現不佳。為此，作者將 CLIMATEBERT 預訓練於超過 200 萬篇來自新聞、研究文章及公司氣候報告等多元氣候相關文本上。實驗結果顯示，這種專門的預訓練方法顯著提升了模型在氣候相關下游任務上的表現。</p>
+
+      <h2>Key points</h2>
+      <ul class="points"><li>CLIMATEBERT 是一個基於 Transformer 的語言模型</li><li>它透過超過 200 萬篇氣候相關文本進行額外預訓練</li><li>該模型在掩碼語言模型目標上取得了 48% 的改進</li><li>在文本分類、情感分析和事實核查等任務中，降低了錯誤率 3.57% 至 35.71%。</li></ul>
+
+      <h2>Framework / method</h2>
+      <p>CLIMATEBERT 是一種基於 Transformer 架構的語言模型。該模型的關鍵方法是將預訓練過程擴展到專門的氣候文本數據集上，這使得模型能夠更準確地捕捉氣候相關文本中的特定語言特徵和上下文關係。透過對大量氣候相關文本進行額外預訓練，旨在彌補通用語言模型在處理專業、細微的氣候術語時的不足。</p>
+
+      <div class="matters">
+        <h2 style="margin-top:0">Why it matters</h2>
+        <p style="margin-bottom:0">這項研究的意義在於它為自然語言處理（NLP）在氣候領域的應用提供了更精確的基礎。由於氣候政策、ESG 報告和潔淨能源決策高度依賴於文本信息的準確理解，如果模型無法正確處理專業的氣候相關文本，將會影響對氣候風險的分析、數據分類以及環境資訊的揭露。CLIMATEBERT 的發展有助於建立更可靠的工具，以自動化地從大量的氣候報告中提取關鍵信息，從而提升 ESG 實務和潔淨能源決策的準確性。</p>
+      </div>
+
+      <h2>Limits</h2>
+      <p>本研究主要聚焦於語言模型的性能提升，並未直接探討 CLIMATEBERT 在實際氣候政策制定或ESG報告流程中的應用效果。結果的驗證範圍僅限於文本分類、情感分析和事實核查等下游任務。此外，摘要中未提供關於所用 200 萬篇文本資料集的具體來源細節。</p>
+
+      <h2>Audience</h2>
+      <p>如果你正在從事氣候數據分析、ESG 報告自動化或環境文本處理的領域。</p>
+
+      <p class="footer">PaperDeck fair brief · primary source attributed above · not affiliated with the source organization</p>
+    </article>
+  </main>
+  <!-- generator=gemma4:e2b; generated=2026-07-26; mode=fair; do-not-index-as-content -->
+</body>
+</html>
