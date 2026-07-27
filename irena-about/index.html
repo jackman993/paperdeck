@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>IRENA Agency Overview</title>
-  <meta name="description" content="The International Renewable Energy Agency (IRENA) is a lead global intergovernmental agency focused on energy transformation. It functions as a principal platfo" />
+  <meta name="description" content="The International Renewable Energy Agency (IRENA) is a lead global intergovernmental agency focused on energy transformation. It functions as the principal plat" />
   <meta name="robots" content="index, follow" />
   <meta name="keywords" content="ESG, sustainability, sustainable development, climate finance, sustainable finance, climate disclosure, environmental reporting, PaperDeck fair brief, intergovernmental agency, climate science, renewable energy policy, IRENA, International Renewable Energy Agency" />
   <link rel="canonical" href="https://jackman993.github.io/paperdeck/irena-about/" />
@@ -100,6 +100,30 @@
       font-size: 0.8rem;
       color: var(--muted);
     }
+    .hero-figure {
+      margin: 0 0 1.35rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      overflow: hidden;
+    }
+    .hero-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 22rem;
+      object-fit: cover;
+    }
+    .hero-figure figcaption {
+      margin: 0;
+      padding: 0.65rem 0.75rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: #f7faf7;
+    }
+    .hero-figure a { color: var(--brand); }
     @media (min-width: 720px) {
       .wrap { padding: 1.75rem 1rem 2.5rem; }
       .sheet { padding: 1.75rem 1.85rem 2rem; }
@@ -110,8 +134,8 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "IRENA Agency Overview",
-  "alternativeHeadline": "Role of the International Renewable Energy Agency in Global Energy Transformation",
-  "description": "The International Renewable Energy Agency (IRENA) is a lead global intergovernmental agency focused on energy transformation. It functions as a principal platform for international cooperation, supporting countries through their energy transitions, and providing data and analyses on technology, poli",
+  "alternativeHeadline": "Global platform for renewable energy transformation and knowledge sharing",
+  "description": "The International Renewable Energy Agency (IRENA) is a lead global intergovernmental agency focused on energy transformation. It functions as the principal platform for international cooperation, supporting countries in their energy transitions, and providing data and analyses across technology, inn",
   "inLanguage": "en",
   "isAccessibleForFree": true,
   "url": "https://jackman993.github.io/paperdeck/irena-about/",
@@ -120,11 +144,18 @@
     "@id": "https://jackman993.github.io/paperdeck/irena-about/"
   },
   "datePublished": "2026-07-26",
-  "dateModified": "2026-07-26",
+  "dateModified": "2026-07-27",
   "author": {
-    "@type": "Organization",
-    "name": "IRENA",
-    "url": "https://www.irena.org/"
+    "@type": "Person",
+    "name": "Anna Nowak",
+    "url": "https://jackman993.github.io/paperdeck/editors/anna-nowak/",
+    "jobTitle": "Editorial writer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "PaperDeck",
+      "url": "https://jackman993.github.io/paperdeck/"
+    },
+    "description": "PaperDeck editorial writer of attributed fair briefs: popular-science summaries compiled from primary public sources. Not affiliated with the source organizations."
   },
   "publisher": {
     "@type": "Organization",
@@ -143,13 +174,18 @@
       "@type": "ImageObject",
       "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
     },
-    "description": "Compiled this editorial fair brief from the primary source; not the original content author."
+    "description": "Editorial compiler of this attributed fair brief about the source organization; not affiliated with that organization."
   },
   "about": [
     {
       "@type": "Organization",
       "name": "IRENA",
-      "url": "https://www.irena.org/"
+      "sameAs": "https://en.wikipedia.org/wiki/International_Renewable_Energy_Agency"
+    },
+    {
+      "@type": "Thing",
+      "name": "Renewable energy",
+      "sameAs": "https://en.wikipedia.org/wiki/Renewable_energy"
     },
     {
       "@type": "Thing",
@@ -163,7 +199,8 @@
     "publisher": {
       "@type": "Organization",
       "name": "IRENA",
-      "url": "https://www.irena.org/"
+      "url": "https://www.irena.org/",
+      "sameAs": "https://en.wikipedia.org/wiki/International_Renewable_Energy_Agency"
     }
   },
   "keywords": [
@@ -182,7 +219,8 @@
     "International Renewable Energy Agency"
   ],
   "creativeWorkStatus": "Published",
-  "abstract": "The International Renewable Energy Agency (IRENA) is a lead global intergovernmental agency focused on energy transformation. It functions as a principal platform for international cooperation, supporting countries through their energy transitions, and providing data and analyses on technology, policy, finance, and investment. IRENA drives the widespread adoption of renewable energy sources to achieve sustainable development, energy access, security, and prosperity."
+  "abstract": "The International Renewable Energy Agency (IRENA) is a lead global intergovernmental agency focused on energy transformation. It functions as the principal platform for international cooperation, supporting countries in their energy transitions, and providing data and analyses across technology, innovation, policy, finance, and investment. IRENA drives the widespread adoption of renewable energy sources to achieve sustainable development, energy access, security, and prosperity.",
+  "image": "https://jackman993.github.io/paperdeck/irena-about/figure.png"
 }
   </script>
 </head>
@@ -191,7 +229,7 @@
     <article class="sheet">
       <p class="brand">PaperDeck · Fair brief</p>
       <h1>IRENA Agency Overview</h1>
-      <p class="subtitle">Role of the International Renewable Energy Agency in Global Energy Transformation</p>
+      <p class="subtitle">Global platform for renewable energy transformation and knowledge sharing</p>
 
       <section class="source" aria-label="Source attribution">
         <div><strong>Document:</strong> IRENA — About the Agency</div>
@@ -199,33 +237,34 @@
         <div><strong>Type:</strong> agency</div>
         <div><strong>Primary source:</strong> <a href="https://www.irena.org/About" rel="noopener" target="_blank">https://www.irena.org/About</a></div>
         <div><strong>DOI:</strong> Not stated in source</div>
-        <div><strong>Brief compiled by:</strong> PaperDeck (editorial fair brief; not the original publisher)</div>
-        <div><strong>Retrieved:</strong> 2026-07-26</div>
+        <div><strong>Brief author:</strong> Anna Nowak (PaperDeck editorial fair brief about the source organization)</div>
+        <div><strong>Published:</strong> 2026-07-26</div>
       </section>
 
+      <figure class="hero-figure"><img src="./figure.png" alt="Illustration from the primary source page" loading="lazy" decoding="async" /><figcaption>Illustration from the primary source page. <a href="https://www.irena.org/-/media/Irena/Images/annual-report-promo/Annual-report-of-DG-2022-2023.png?w=68&amp;h=97&amp;as=1&amp;bc=ffffff&amp;cc=1&amp;hash=F36177950CFD1689011092EFAFFF33F4" rel="noopener" target="_blank">Original image</a> Image © IRENA. Reproduced here for editorial commentary in this fair brief; all rights remain with the copyright holder. PaperDeck is not affiliated with IRENA.</figcaption></figure>
+
       <h2>Summary</h2>
-      <p>The International Renewable Energy Agency (IRENA) is a lead global intergovernmental agency focused on energy transformation. It functions as a principal platform for international cooperation, supporting countries through their energy transitions, and providing data and analyses on technology, policy, finance, and investment. IRENA drives the widespread adoption of renewable energy sources to achieve sustainable development, energy access, security, and prosperity.</p>
+      <p>The International Renewable Energy Agency (IRENA) is a lead global intergovernmental agency focused on energy transformation. It functions as the principal platform for international cooperation, supporting countries in their energy transitions, and providing data and analyses across technology, innovation, policy, finance, and investment. IRENA drives the widespread adoption of renewable energy sources to achieve sustainable development, energy access, security, and prosperity.</p>
 
       <h2>Key points</h2>
-      <ul class="points"><li>IRENA is an intergovernmental agency for energy transformation</li><li>it serves as a platform for international cooperation</li><li>it provides data and analyses on energy technology, policy, finance, and investment</li><li>membership includes 171 countries and the EU</li><li>it promotes the sustainable use of all forms of renewable energy</li></ul>
+      <ul class="points"><li>IRENA is a global intergovernmental agency for energy transformation</li><li>It serves as the principal platform for international cooperation on renewable energy</li><li>It supports countries in their energy transitions</li><li>It provides state-of-the-art data and analyses on energy technology, policy, and finance</li><li>Membership includes 171 countries and the EU</li></ul>
 
       <h2>Framework / method</h2>
-      <p>IRENA operates as a central repository for knowledge, policy, and technology related to renewable energy. It facilitates international cooperation among its members to align global energy discourse with priorities aimed at accelerating the deployment of renewables-based energy transitions worldwide. This function is supported by providing state-of-the-art data and analyses.</p>
+      <p>IRENA operates as a central repository of knowledge, policy, technology, and financial information related to renewable energy. The agency facilitates international cooperation among its member states to align global energy discourse with priorities aimed at accelerating the deployment of renewables-based energy transitions worldwide.</p>
 
       <div class="matters">
         <h2 style="margin-top:0">Why it matters</h2>
-        <p style="margin-bottom:0">IRENA’s work is critical for achieving sustainability and climate goals by focusing on the widespread adoption of renewable energy, including solar, wind, bioenergy, geothermal, and hydropower. By supporting countries in their energy transitions, IRENA contributes directly to enhancing energy access, ensuring energy security, and fostering economic and social resilience. The agency acts as a key platform for coordinating global efforts necessary to build a climate-proof future.</p>
+        <p style="margin-bottom:0">IRENA is crucial for achieving energy security and climate-proof futures by promoting the sustainable use of diverse renewable energy forms, including solar, wind, bioenergy, geothermal, and hydropower. By providing data and analyses on technology, policy, and finance, IRENA supports economic and social resilience. The agency drives global efforts to ensure energy access and foster prosperity through sustainable energy deployment.</p>
       </div>
 
       <h2>Limits</h2>
-      <p>The provided text describes IRENA’s mandate and function but does not contain specific quantitative data or detailed programmatic outcomes from the Annual Report. Further verification is required regarding the specifics of the knowledge repository and financial guidance provided by the agency.</p>
+      <p>The provided text describes IRENA&#x27;s mandate and function but does not contain specific quantitative data or detailed programmatic results for the 2024-2025 period. Further details regarding specific financial commitments or operational metrics are not available in this source.</p>
 
       <h2>Audience</h2>
-      <p>If you are involved in energy policy, finance, technology, or sustainability initiatives, this overview outlines a key global resource for renewable energy cooperation.</p>
+      <p>If you are interested in global renewable energy policy, technology deployment, and international cooperation, this overview provides foundational context on IRENA’s role.</p>
 
       <p class="footer">PaperDeck fair brief · primary source attributed above · not affiliated with the source organization</p>
     </article>
   </main>
-  <!-- generator=gemma4:e2b; generated=2026-07-26; mode=fair; do-not-index-as-content -->
 </body>
 </html>
