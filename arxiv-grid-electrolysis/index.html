@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multi-Scale Optimization for Grid-Integrated Electrolysis</title>
+  <meta name="description" content="This work introduces a mixed-integer linear program (MILP) optimization framework designed to manage the multi-scale coupling between short-term operational fle" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="electrolysis, grid integration, renewable energy, multi-scale optimization, flexible load, wind and solar, MILP, LCOH, arXiv preprint" />
+  <link rel="canonical" href="https://jackman993.github.io/paperdeck/arxiv-grid-electrolysis/" />
+  <meta name="citation_title" content="A Multi-Scale Optimization Framework for Grid-Integrated Electrolysis" />
+  <meta name="citation_author" content="Jennings, Kiernan X." />
+  <meta name="citation_author" content="Zavala, Victor M." />
+  <meta name="citation_author" content="Avraamidou, Styliani" />
+  <meta name="citation_technical_report_institution" content="arXiv" />
+  <meta name="citation_arxiv_id" content="2607.09512" />
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2607.09512.pdf" />
+  <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2607.09512" />
+  <meta name="citation_publication_date" content="2026/07/10" />
+  <meta name="citation_online_date" content="2026/07/10" />
+  <meta name="citation_doi" content="10.48550/arXiv.2607.09512" />
+  <style>
+    :root {
+      --bg: #f4f6f3;
+      --paper: #fbfcf9;
+      --ink: #1c2420;
+      --muted: #5c6b63;
+      --line: #d7e0d9;
+      --brand: #1f4d3a;
+      --accent: #b08d4a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+    .wrap {
+      width: min(40rem, 100%);
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 1.25rem 1.15rem 1.75rem;
+    }
+    .brand {
+      margin: 0 0 0.85rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.35rem, 4.5vw, 1.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-weight: 650;
+    }
+    .subtitle {
+      margin: 0 0 1.1rem;
+      color: var(--muted);
+      font-size: 1rem;
+      font-style: italic;
+    }
+    .source {
+      margin: 0 0 1.35rem;
+      padding: 0.85rem 0.9rem;
+      border-left: 3px solid var(--accent);
+      background: #eef3ef;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .source a { color: var(--brand); overflow-wrap: anywhere; }
+    .source div + div { margin-top: 0.25rem; }
+    h2 {
+      margin: 1.35rem 0 0.45rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand);
+    }
+    p { margin: 0 0 0.75rem; }
+    .points {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    .points li { margin: 0 0 0.45rem; }
+    .matters {
+      margin: 1rem 0;
+      padding: 0.9rem 0.95rem;
+      background: #eef3ef;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .footer {
+      margin-top: 1.5rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line);
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .hero-figure {
+      margin: 0 0 1.35rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      overflow: hidden;
+    }
+    .hero-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 22rem;
+      object-fit: cover;
+    }
+    .hero-figure figcaption {
+      margin: 0;
+      padding: 0.65rem 0.75rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: #f7faf7;
+    }
+    .hero-figure a { color: var(--brand); }
+    @media (min-width: 720px) {
+      .wrap { padding: 1.75rem 1rem 2.5rem; }
+      .sheet { padding: 1.75rem 1.85rem 2rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Multi-Scale Optimization for Grid-Integrated Electrolysis",
+  "alternativeHeadline": "A framework balancing operational flexibility and long-term stack management in hydrogen production.",
+  "description": "This work introduces a mixed-integer linear program (MILP) optimization framework designed to manage the multi-scale coupling between short-term operational flexibility in water electrolyzers and long-term decisions regarding stack replacement driven by degradation. The research investigates how sch",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "url": "https://jackman993.github.io/paperdeck/arxiv-grid-electrolysis/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jackman993.github.io/paperdeck/arxiv-grid-electrolysis/"
+  },
+  "datePublished": "2026-07-10",
+  "dateModified": "2026-07-28",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jennings, Kiernan X."
+    },
+    {
+      "@type": "Person",
+      "name": "Zavala, Victor M."
+    },
+    {
+      "@type": "Person",
+      "name": "Avraamidou, Styliani"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    }
+  },
+  "editor": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    },
+    "description": "Compiled this editorial research brief from the primary scholarly source; not the original paper author."
+  },
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Electrolysis",
+      "sameAs": "https://en.wikipedia.org/wiki/Electrolysis"
+    },
+    {
+      "@type": "Thing",
+      "name": "Renewable energy",
+      "sameAs": "https://en.wikipedia.org/wiki/Renewable_energy"
+    },
+    {
+      "@type": "Thing",
+      "name": "Electric power system",
+      "sameAs": "https://en.wikipedia.org/wiki/Electric_power_system"
+    },
+    {
+      "@type": "Thing",
+      "name": "A Multi-Scale Optimization Framework for Grid-Integrated Electrolysis"
+    }
+  ],
+  "isBasedOn": {
+    "@type": "ScholarlyArticle",
+    "name": "A Multi-Scale Optimization Framework for Grid-Integrated Electrolysis",
+    "url": "https://arxiv.org/abs/2607.09512",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Jennings, Kiernan X."
+      },
+      {
+        "@type": "Person",
+        "name": "Zavala, Victor M."
+      },
+      {
+        "@type": "Person",
+        "name": "Avraamidou, Styliani"
+      }
+    ],
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arXiv.2607.09512"
+    },
+    "sameAs": "https://doi.org/10.48550/arXiv.2607.09512"
+  },
+  "keywords": [
+    "electrolysis",
+    "grid integration",
+    "renewable energy",
+    "multi-scale optimization",
+    "flexible load",
+    "wind and solar",
+    "MILP",
+    "LCOH",
+    "arXiv preprint"
+  ],
+  "creativeWorkStatus": "Published",
+  "abstract": "This work introduces a mixed-integer linear program (MILP) optimization framework designed to manage the multi-scale coupling between short-term operational flexibility in water electrolyzers and long-term decisions regarding stack replacement driven by degradation. The research investigates how scheduling demand response (DR) operations interacts with replacement decisions over extended periods. A case study involving a 2.2 MW alkaline electrolyzer over 22 years demonstrates significant economic and lifetime benefits.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2607.09512"
+  },
+  "sameAs": "https://doi.org/10.48550/arXiv.2607.09512",
+  "image": "https://jackman993.github.io/paperdeck/arxiv-grid-electrolysis/figure.png"
+}
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <article class="sheet">
+      <p class="brand">PaperDeck · Research brief</p>
+      <h1>Multi-Scale Optimization for Grid-Integrated Electrolysis</h1>
+      <p class="subtitle">A framework balancing operational flexibility and long-term stack management in hydrogen production.</p>
+
+      <section class="source" aria-label="Source attribution">
+        <div><strong>Document:</strong> A Multi-Scale Optimization Framework for Grid-Integrated Electrolysis</div>
+        <div><strong>Source organization:</strong> arXiv</div>
+        <div><strong>Type:</strong> arxiv</div>
+        <div><strong>Primary source:</strong> <a href="https://arxiv.org/abs/2607.09512" rel="noopener" target="_blank">https://arxiv.org/abs/2607.09512</a></div>
+        <div><strong>DOI:</strong> <a href="https://doi.org/10.48550/arXiv.2607.09512" rel="noopener" target="_blank">10.48550/arXiv.2607.09512</a></div>
+        <div><strong>Brief author:</strong> Primary-source authors (see arXiv / citation meta)</div>
+        <div><strong>Published:</strong> 2026-07-10</div>
+      </section>
+
+      <figure class="hero-figure"><img src="./figure.png" alt="Refer to caption" loading="lazy" decoding="async" /><figcaption>Figure 1 : Schematic representation of the time horizons in the multi-scale optimization formulation. For N N years, each year ( m m ) contains J J days ( d d ) and each day contains P P time instants ( i i ).. <a href="https://arxiv.org/html/2607.09512v1/x1.png" rel="noopener" target="_blank">Original figure</a> Figure from the arXiv preprint; © the paper authors. Reproduced here for editorial research brief commentary. PaperDeck is not the original publisher.</figcaption></figure>
+
+      <h2>Summary</h2>
+      <p>This work introduces a mixed-integer linear program (MILP) optimization framework designed to manage the multi-scale coupling between short-term operational flexibility in water electrolyzers and long-term decisions regarding stack replacement driven by degradation. The research investigates how scheduling demand response (DR) operations interacts with replacement decisions over extended periods. A case study involving a 2.2 MW alkaline electrolyzer over 22 years demonstrates significant economic and lifetime benefits.</p>
+
+      <h2>Key points</h2>
+      <ul class="points"><li>The framework couples short-term operational flexibility with long-term stack replacement decisions</li><li>Multi-scale scheduling extends optimal stack lifetimes by up to 2 years</li><li>Load-shifting reduces lifetime electricity expenses by 33% relative to constant operation</li><li>The analysis challenges the feasibility of standard Levelized Cost of Hydrogen (LCOH) targets based solely on market arbitrage</li></ul>
+
+      <h2>Framework / method</h2>
+      <p>The study employs a mixed-integer linear program (MILP) optimization framework to model the multi-scale interaction between operational flexibility and degradation. This approach allows for studying how dynamic demand response scheduling influences long-term stack replacement strategies, providing a method to quantify the economic value of integrated decisions.</p>
+
+      <div class="matters">
+        <h2 style="margin-top:0">Why it matters</h2>
+        <p style="margin-bottom:0">The research addresses the challenge of integrating flexible technologies like electrolysis into volatile power grids by managing device degradation simultaneously. By optimizing both short-term flexibility and long-term maintenance, the framework reveals significant potential for extending asset lifetimes and reducing operational costs. This quantification highlights the largely unexploited economic value inherent in multi-scale optimization for grid-integrated hydrogen production.</p>
+      </div>
+
+      <h2>Limits</h2>
+      <p>The study uses a specific case study involving a 2.2 MW alkaline water electrolyzer over 22 years to illustrate the framework&#x27;s application. Further verification is needed regarding the generalizability of these results across different electrolyzer types and operational scenarios.</p>
+
+      <h2>Audience</h2>
+      <p>If you are working on grid integration, renewable energy storage, or hydrogen production economics, this framework provides a method for optimizing system performance.</p>
+
+      <p class="footer">PaperDeck research brief · primary scholarly source attributed above · not affiliated with the authors</p>
+    </article>
+  </main>
+</body>
+</html>

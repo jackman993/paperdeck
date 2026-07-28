@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Identifying Urban Power Grid Topology</title>
+  <meta name="description" content="Understanding the complex topology of urban power grids is essential for effective energy prognosis, power flow management, and system resilience analysis. This" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="urban power grid, topology identification, open data, distribution network, grid hierarchy, power flow, power grid, arXiv preprint" />
+  <link rel="canonical" href="https://jackman993.github.io/paperdeck/arxiv-urban-grid-topo/" />
+  <meta name="citation_title" content="Urban Power Grid Topology and Hierarchy Identification from Open Data" />
+  <meta name="citation_author" content="Zhang, Shiliang" />
+  <meta name="citation_author" content="Maharjan, Sabita" />
+  <meta name="citation_technical_report_institution" content="arXiv" />
+  <meta name="citation_arxiv_id" content="2606.21352" />
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2606.21352.pdf" />
+  <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2606.21352" />
+  <meta name="citation_publication_date" content="2026/06/19" />
+  <meta name="citation_online_date" content="2026/06/19" />
+  <meta name="citation_doi" content="10.48550/arXiv.2606.21352" />
+  <style>
+    :root {
+      --bg: #f4f6f3;
+      --paper: #fbfcf9;
+      --ink: #1c2420;
+      --muted: #5c6b63;
+      --line: #d7e0d9;
+      --brand: #1f4d3a;
+      --accent: #b08d4a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+    .wrap {
+      width: min(40rem, 100%);
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 1.25rem 1.15rem 1.75rem;
+    }
+    .brand {
+      margin: 0 0 0.85rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.35rem, 4.5vw, 1.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-weight: 650;
+    }
+    .subtitle {
+      margin: 0 0 1.1rem;
+      color: var(--muted);
+      font-size: 1rem;
+      font-style: italic;
+    }
+    .source {
+      margin: 0 0 1.35rem;
+      padding: 0.85rem 0.9rem;
+      border-left: 3px solid var(--accent);
+      background: #eef3ef;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .source a { color: var(--brand); overflow-wrap: anywhere; }
+    .source div + div { margin-top: 0.25rem; }
+    h2 {
+      margin: 1.35rem 0 0.45rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand);
+    }
+    p { margin: 0 0 0.75rem; }
+    .points {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    .points li { margin: 0 0 0.45rem; }
+    .matters {
+      margin: 1rem 0;
+      padding: 0.9rem 0.95rem;
+      background: #eef3ef;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .footer {
+      margin-top: 1.5rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line);
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .hero-figure {
+      margin: 0 0 1.35rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      overflow: hidden;
+    }
+    .hero-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 22rem;
+      object-fit: cover;
+    }
+    .hero-figure figcaption {
+      margin: 0;
+      padding: 0.65rem 0.75rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: #f7faf7;
+    }
+    .hero-figure a { color: var(--brand); }
+    @media (min-width: 720px) {
+      .wrap { padding: 1.75rem 1rem 2.5rem; }
+      .sheet { padding: 1.75rem 1.85rem 2rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Identifying Urban Power Grid Topology",
+  "alternativeHeadline": "An open-data framework for mapping high-voltage infrastructure and last-mile distribution networks",
+  "description": "Understanding the complex topology of urban power grids is essential for effective energy prognosis, power flow management, and system resilience analysis. This paper addresses the barrier created by proprietary grid data by developing an open-data-driven framework. The method fuses public infrastru",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "url": "https://jackman993.github.io/paperdeck/arxiv-urban-grid-topo/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jackman993.github.io/paperdeck/arxiv-urban-grid-topo/"
+  },
+  "datePublished": "2026-06-19",
+  "dateModified": "2026-07-28",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zhang, Shiliang"
+    },
+    {
+      "@type": "Person",
+      "name": "Maharjan, Sabita"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    }
+  },
+  "editor": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    },
+    "description": "Compiled this editorial research brief from the primary scholarly source; not the original paper author."
+  },
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Electric power distribution",
+      "sameAs": "https://en.wikipedia.org/wiki/Electric_power_distribution"
+    },
+    {
+      "@type": "Thing",
+      "name": "Open data",
+      "sameAs": "https://en.wikipedia.org/wiki/Open_data"
+    },
+    {
+      "@type": "Thing",
+      "name": "Network topology",
+      "sameAs": "https://en.wikipedia.org/wiki/Network_topology"
+    },
+    {
+      "@type": "Thing",
+      "name": "Urban Power Grid Topology and Hierarchy Identification from Open Data"
+    }
+  ],
+  "isBasedOn": {
+    "@type": "ScholarlyArticle",
+    "name": "Urban Power Grid Topology and Hierarchy Identification from Open Data",
+    "url": "https://arxiv.org/abs/2606.21352",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Zhang, Shiliang"
+      },
+      {
+        "@type": "Person",
+        "name": "Maharjan, Sabita"
+      }
+    ],
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arXiv.2606.21352"
+    },
+    "sameAs": "https://doi.org/10.48550/arXiv.2606.21352"
+  },
+  "keywords": [
+    "urban power grid",
+    "topology identification",
+    "open data",
+    "distribution network",
+    "grid hierarchy",
+    "power flow",
+    "power grid",
+    "arXiv preprint"
+  ],
+  "creativeWorkStatus": "Published",
+  "abstract": "Understanding the complex topology of urban power grids is essential for effective energy prognosis, power flow management, and system resilience analysis. This paper addresses the barrier created by proprietary grid data by developing an open-data-driven framework. The method fuses public infrastructure data with geospatial machine learning on building data to identify the complete power grid topology, from high-voltage transmission down to individual building connections. The framework was successfully applied to reconstruct the full grid for the district of Alna in Oslo, Norway.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2606.21352"
+  },
+  "sameAs": "https://doi.org/10.48550/arXiv.2606.21352",
+  "image": "https://jackman993.github.io/paperdeck/arxiv-urban-grid-topo/figure.png"
+}
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <article class="sheet">
+      <p class="brand">PaperDeck · Research brief</p>
+      <h1>Identifying Urban Power Grid Topology</h1>
+      <p class="subtitle">An open-data framework for mapping high-voltage infrastructure and last-mile distribution networks</p>
+
+      <section class="source" aria-label="Source attribution">
+        <div><strong>Document:</strong> Urban Power Grid Topology and Hierarchy Identification from Open Data</div>
+        <div><strong>Source organization:</strong> arXiv</div>
+        <div><strong>Type:</strong> arxiv</div>
+        <div><strong>Primary source:</strong> <a href="https://arxiv.org/abs/2606.21352" rel="noopener" target="_blank">https://arxiv.org/abs/2606.21352</a></div>
+        <div><strong>DOI:</strong> <a href="https://doi.org/10.48550/arXiv.2606.21352" rel="noopener" target="_blank">10.48550/arXiv.2606.21352</a></div>
+        <div><strong>Brief author:</strong> Primary-source authors (see arXiv / citation meta)</div>
+        <div><strong>Published:</strong> 2026-06-19</div>
+      </section>
+
+      <figure class="hero-figure"><img src="./figure.png" alt="Refer to caption" loading="lazy" decoding="async" /><figcaption>Figure 1: Overview of the workflow for our urban power grid identification. (a) presents the data from OpenStreetMap including power line geometries, land-use type of areas that urban buildings belong to, footprints of individual buildings,. <a href="https://arxiv.org/html/2606.21352v1/x1.png" rel="noopener" target="_blank">Original figure</a> Figure from the arXiv preprint; © the paper authors. Reproduced here for editorial research brief commentary. PaperDeck is not the original publisher.</figcaption></figure>
+
+      <h2>Summary</h2>
+      <p>Understanding the complex topology of urban power grids is essential for effective energy prognosis, power flow management, and system resilience analysis. This paper addresses the barrier created by proprietary grid data by developing an open-data-driven framework. The method fuses public infrastructure data with geospatial machine learning on building data to identify the complete power grid topology, from high-voltage transmission down to individual building connections. The framework was successfully applied to reconstruct the full grid for the district of Alna in Oslo, Norway.</p>
+
+      <h2>Key points</h2>
+      <ul class="points"><li>Develops an open-data framework for identifying urban power grid topology</li><li>Fuses public infrastructure data with geospatial machine learning</li><li>Reconstructs the complete grid topology for 7,330 buildings in Oslo</li><li>Provides a tool for power system analysis and resilience assessment</li></ul>
+
+      <h2>Framework / method</h2>
+      <p>The research employs an open-data-driven framework that fuses public infrastructure data (power-lines, substations, transformers, poles) to map the high and medium-voltage skeleton using graph-based algorithms. Subsequently, geospatial machine learning is applied to OpenStreetMap building data to cluster power demand. This clustering allows for the inference of the physical topology of the final distribution lines connecting these clustered buildings.</p>
+
+      <div class="matters">
+        <h2 style="margin-top:0">Why it matters</h2>
+        <p style="margin-bottom:0">This research provides a critical tool that facilitates advanced power system analysis. It enables researchers and operators to perform tasks such as power flow optimization, simulate cascading failures, and assess grid resilience against the penetration of distributed renewable generation. By making complex topology information accessible through open data methods, it lowers barriers for innovation in managing modern energy systems.</p>
+      </div>
+
+      <h2>Limits</h2>
+      <p>The study focuses on reconstructing the topology based on available public infrastructure and building data. The results are specific to the district of Alna in Oslo, Norway, and represent a reconstruction rather than direct measurement of proprietary grid data. Further verification of the inferred distribution line topologies is implied but not explicitly detailed in the abstract.</p>
+
+      <h2>Audience</h2>
+      <p>If you are working on energy systems research or infrastructure analysis, this framework offers a method for accessing and analyzing complex urban power grid data.</p>
+
+      <p class="footer">PaperDeck research brief · primary scholarly source attributed above · not affiliated with the authors</p>
+    </article>
+  </main>
+</body>
+</html>

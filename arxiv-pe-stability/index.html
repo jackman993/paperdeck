@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Geometric Decentralized Stability Certificate for Power Systems</title>
+  <meta name="description" content="The integration of power converters introduces significant complexity into power system dynamics, making stability analysis challenging due to the curse of dime" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="power electronics, grid stability, decentralized control, inverter-based resources, stability certificate, variable operating points, arXiv preprint" />
+  <link rel="canonical" href="https://jackman993.github.io/paperdeck/arxiv-pe-stability/" />
+  <meta name="citation_title" content="Geometric Decentralized Stability Certificate of Power Electronics-Dominated Power Systems Covering Variable Operating Points" />
+  <meta name="citation_author" content="Leng, Ruohan" />
+  <meta name="citation_author" content="Huang, Linbin" />
+  <meta name="citation_author" content="Luo, Liangxiao" />
+  <meta name="citation_author" content="Xin, Huanhai" />
+  <meta name="citation_author" content="Wang, Xiongfei" />
+  <meta name="citation_author" content="Dörfler, Florian" />
+  <meta name="citation_technical_report_institution" content="arXiv" />
+  <meta name="citation_arxiv_id" content="2607.10335" />
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2607.10335.pdf" />
+  <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2607.10335" />
+  <meta name="citation_publication_date" content="2026/07/11" />
+  <meta name="citation_online_date" content="2026/07/11" />
+  <meta name="citation_doi" content="10.48550/arXiv.2607.10335" />
+  <style>
+    :root {
+      --bg: #f4f6f3;
+      --paper: #fbfcf9;
+      --ink: #1c2420;
+      --muted: #5c6b63;
+      --line: #d7e0d9;
+      --brand: #1f4d3a;
+      --accent: #b08d4a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+    .wrap {
+      width: min(40rem, 100%);
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 1.25rem 1.15rem 1.75rem;
+    }
+    .brand {
+      margin: 0 0 0.85rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.35rem, 4.5vw, 1.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-weight: 650;
+    }
+    .subtitle {
+      margin: 0 0 1.1rem;
+      color: var(--muted);
+      font-size: 1rem;
+      font-style: italic;
+    }
+    .source {
+      margin: 0 0 1.35rem;
+      padding: 0.85rem 0.9rem;
+      border-left: 3px solid var(--accent);
+      background: #eef3ef;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .source a { color: var(--brand); overflow-wrap: anywhere; }
+    .source div + div { margin-top: 0.25rem; }
+    h2 {
+      margin: 1.35rem 0 0.45rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand);
+    }
+    p { margin: 0 0 0.75rem; }
+    .points {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    .points li { margin: 0 0 0.45rem; }
+    .matters {
+      margin: 1rem 0;
+      padding: 0.9rem 0.95rem;
+      background: #eef3ef;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .footer {
+      margin-top: 1.5rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line);
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .hero-figure {
+      margin: 0 0 1.35rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      overflow: hidden;
+    }
+    .hero-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 22rem;
+      object-fit: cover;
+    }
+    .hero-figure figcaption {
+      margin: 0;
+      padding: 0.65rem 0.75rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: #f7faf7;
+    }
+    .hero-figure a { color: var(--brand); }
+    @media (min-width: 720px) {
+      .wrap { padding: 1.75rem 1rem 2.5rem; }
+      .sheet { padding: 1.75rem 1.85rem 2rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Geometric Decentralized Stability Certificate for Power Systems",
+  "alternativeHeadline": "A method for analyzing stability in power electronics-dominated systems with variable operating points",
+  "description": "The integration of power converters introduces significant complexity into power system dynamics, making stability analysis challenging due to the curse of dimensionality. System stability is dependent on variable operating points defined by voltage, active, and reactive power across heterogeneous c",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "url": "https://jackman993.github.io/paperdeck/arxiv-pe-stability/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jackman993.github.io/paperdeck/arxiv-pe-stability/"
+  },
+  "datePublished": "2026-07-11",
+  "dateModified": "2026-07-28",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Leng, Ruohan"
+    },
+    {
+      "@type": "Person",
+      "name": "Huang, Linbin"
+    },
+    {
+      "@type": "Person",
+      "name": "Luo, Liangxiao"
+    },
+    {
+      "@type": "Person",
+      "name": "Xin, Huanhai"
+    },
+    {
+      "@type": "Person",
+      "name": "Wang, Xiongfei"
+    },
+    {
+      "@type": "Person",
+      "name": "Dörfler, Florian"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    }
+  },
+  "editor": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    },
+    "description": "Compiled this editorial research brief from the primary scholarly source; not the original paper author."
+  },
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Power electronics",
+      "sameAs": "https://en.wikipedia.org/wiki/Power_electronics"
+    },
+    {
+      "@type": "Thing",
+      "name": "Electric power system",
+      "sameAs": "https://en.wikipedia.org/wiki/Electric_power_system"
+    },
+    {
+      "@type": "Thing",
+      "name": "Inverter",
+      "sameAs": "https://en.wikipedia.org/wiki/Power_inverter"
+    },
+    {
+      "@type": "Thing",
+      "name": "Geometric Decentralized Stability Certificate of Power Electronics-Dominated Power Systems Covering Variable Operating Points"
+    }
+  ],
+  "isBasedOn": {
+    "@type": "ScholarlyArticle",
+    "name": "Geometric Decentralized Stability Certificate of Power Electronics-Dominated Power Systems Covering Variable Operating Points",
+    "url": "https://arxiv.org/abs/2607.10335",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Leng, Ruohan"
+      },
+      {
+        "@type": "Person",
+        "name": "Huang, Linbin"
+      },
+      {
+        "@type": "Person",
+        "name": "Luo, Liangxiao"
+      },
+      {
+        "@type": "Person",
+        "name": "Xin, Huanhai"
+      },
+      {
+        "@type": "Person",
+        "name": "Wang, Xiongfei"
+      },
+      {
+        "@type": "Person",
+        "name": "Dörfler, Florian"
+      }
+    ],
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arXiv.2607.10335"
+    },
+    "sameAs": "https://doi.org/10.48550/arXiv.2607.10335"
+  },
+  "keywords": [
+    "power electronics",
+    "grid stability",
+    "decentralized control",
+    "inverter-based resources",
+    "stability certificate",
+    "variable operating points",
+    "arXiv preprint"
+  ],
+  "creativeWorkStatus": "Published",
+  "abstract": "The integration of power converters introduces significant complexity into power system dynamics, making stability analysis challenging due to the curse of dimensionality. System stability is dependent on variable operating points defined by voltage, active, and reactive power across heterogeneous converters. This paper proposes a geometric decentralized stability certificate designed to handle these complexities simultaneously. The method allows for decentralized and modular checking of stability certificates, offering a scalable approach for large-scale systems with multiple power electronics.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2607.10335"
+  },
+  "sameAs": "https://doi.org/10.48550/arXiv.2607.10335",
+  "image": "https://jackman993.github.io/paperdeck/arxiv-pe-stability/figure.jpg"
+}
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <article class="sheet">
+      <p class="brand">PaperDeck · Research brief</p>
+      <h1>Geometric Decentralized Stability Certificate for Power Systems</h1>
+      <p class="subtitle">A method for analyzing stability in power electronics-dominated systems with variable operating points</p>
+
+      <section class="source" aria-label="Source attribution">
+        <div><strong>Document:</strong> Geometric Decentralized Stability Certificate of Power Electronics-Dominated Power Systems Covering Variable Operating Points</div>
+        <div><strong>Source organization:</strong> arXiv</div>
+        <div><strong>Type:</strong> arxiv</div>
+        <div><strong>Primary source:</strong> <a href="https://arxiv.org/abs/2607.10335" rel="noopener" target="_blank">https://arxiv.org/abs/2607.10335</a></div>
+        <div><strong>DOI:</strong> <a href="https://doi.org/10.48550/arXiv.2607.10335" rel="noopener" target="_blank">10.48550/arXiv.2607.10335</a></div>
+        <div><strong>Brief author:</strong> Primary-source authors (see arXiv / citation meta)</div>
+        <div><strong>Published:</strong> 2026-07-11</div>
+      </section>
+
+      <figure class="hero-figure"><img src="./figure.jpg" alt="Refer to caption" loading="lazy" decoding="async" /><figcaption>Figure 1: Illustrations of a PE-dominated power system and the control structure of the i i -th converter. The converter can operate either in PQ or PV control mode, and the synchronization unit can be a PLL [ 18 ] .. <a href="https://arxiv.org/html/2607.10335v1/Fig/topology_and_control.jpg" rel="noopener" target="_blank">Original figure</a> Figure from the arXiv preprint; © the paper authors. Reproduced here for editorial research brief commentary. PaperDeck is not the original publisher.</figcaption></figure>
+
+      <h2>Summary</h2>
+      <p>The integration of power converters introduces significant complexity into power system dynamics, making stability analysis challenging due to the curse of dimensionality. System stability is dependent on variable operating points defined by voltage, active, and reactive power across heterogeneous converters. This paper proposes a geometric decentralized stability certificate designed to handle these complexities simultaneously. The method allows for decentralized and modular checking of stability certificates, offering a scalable approach for large-scale systems with multiple power electronics.</p>
+
+      <h2>Key points</h2>
+      <ul class="points"><li>Proposes a geometric decentralized stability certificate for Power Electronics (PE)-dominated systems</li><li>Handles heterogeneous converters and variable operating points</li><li>Utilizes Davis-Wielandt (DW) shell projections to visualize high-dimensional matrix characteristics</li><li>Develops an efficient algorithm for computing stability margins and certified operating regions</li><li>Validates the method using wind power system case studies</li></ul>
+
+      <h2>Framework / method</h2>
+      <p>The approach is developed based on the concept of the Davis-Wielandt (DW) shell and its projections, which are used to effectively visualize the characteristics of high-dimensional complex matrices. The research investigates how these DW shell projections vary with operating points to guide the search for worst-case operating conditions. Furthermore, an efficient algorithm is proposed to compute the stability margin and construct the certified operating regions based on this geometric framework.</p>
+
+      <div class="matters">
+        <h2 style="margin-top:0">Why it matters</h2>
+        <p style="margin-bottom:0">The complexity introduced by power converter integration necessitates advanced methods for ensuring system stability in modern power grids. Traditional analysis struggles with the high dimensionality and variable operating points inherent in these systems. This geometric certificate provides a scalable, decentralized method to certify stability across diverse operating conditions, which is crucial for reliable operation and resilience in large-scale power systems dominated by power electronics.</p>
+      </div>
+
+      <h2>Limits</h2>
+      <p>The effectiveness of the proposed method was validated through case studies involving single-converter and 54-converter wind power systems. Further theoretical verification and application to more complex system topologies are implied but not explicitly detailed in this abstract.</p>
+
+      <h2>Audience</h2>
+      <p>If you are a researcher working on power system stability, control theory, or power electronics, this work offers a novel geometric approach to handling high-dimensional stability analysis.</p>
+
+      <p class="footer">PaperDeck research brief · primary scholarly source attributed above · not affiliated with the authors</p>
+    </article>
+  </main>
+</body>
+</html>

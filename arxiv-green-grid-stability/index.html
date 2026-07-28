@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grid Stability in Renewable Power Systems</title>
+  <meta name="description" content="This commentary addresses concerns regarding the resilience of power grids that rely heavily on renewable generation, highlighted by recent events like the 2025" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="green power grid, renewable generation, grid stability, synthetic inertia, Iberian blackout, grid resilience, power grid, arXiv preprint" />
+  <link rel="canonical" href="https://jackman993.github.io/paperdeck/arxiv-green-grid-stability/" />
+  <meta name="citation_title" content="Rethinking the green power grid for stability, not just for climate" />
+  <meta name="citation_author" content="Wang, Yiming" />
+  <meta name="citation_author" content="Montanari, Arthur N." />
+  <meta name="citation_author" content="Motter, Adilson E." />
+  <meta name="citation_technical_report_institution" content="arXiv" />
+  <meta name="citation_arxiv_id" content="2606.23805" />
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2606.23805.pdf" />
+  <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2606.23805" />
+  <meta name="citation_publication_date" content="2026/06/22" />
+  <meta name="citation_online_date" content="2026/06/22" />
+  <meta name="citation_doi" content="10.48550/arXiv.2606.23805" />
+  <style>
+    :root {
+      --bg: #f4f6f3;
+      --paper: #fbfcf9;
+      --ink: #1c2420;
+      --muted: #5c6b63;
+      --line: #d7e0d9;
+      --brand: #1f4d3a;
+      --accent: #b08d4a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+    .wrap {
+      width: min(40rem, 100%);
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 1.25rem 1.15rem 1.75rem;
+    }
+    .brand {
+      margin: 0 0 0.85rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 0.45rem;
+      font-size: clamp(1.35rem, 4.5vw, 1.75rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-weight: 650;
+    }
+    .subtitle {
+      margin: 0 0 1.1rem;
+      color: var(--muted);
+      font-size: 1rem;
+      font-style: italic;
+    }
+    .source {
+      margin: 0 0 1.35rem;
+      padding: 0.85rem 0.9rem;
+      border-left: 3px solid var(--accent);
+      background: #eef3ef;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .source a { color: var(--brand); overflow-wrap: anywhere; }
+    .source div + div { margin-top: 0.25rem; }
+    h2 {
+      margin: 1.35rem 0 0.45rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand);
+    }
+    p { margin: 0 0 0.75rem; }
+    .points {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    .points li { margin: 0 0 0.45rem; }
+    .matters {
+      margin: 1rem 0;
+      padding: 0.9rem 0.95rem;
+      background: #eef3ef;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .footer {
+      margin-top: 1.5rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line);
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .hero-figure {
+      margin: 0 0 1.35rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      overflow: hidden;
+    }
+    .hero-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 22rem;
+      object-fit: cover;
+    }
+    .hero-figure figcaption {
+      margin: 0;
+      padding: 0.65rem 0.75rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: #f7faf7;
+    }
+    .hero-figure a { color: var(--brand); }
+    @media (min-width: 720px) {
+      .wrap { padding: 1.75rem 1rem 2.5rem; }
+      .sheet { padding: 1.75rem 1.85rem 2rem; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Grid Stability in Renewable Power Systems",
+  "alternativeHeadline": "Achieving resilience through synthetic inertia and advanced control",
+  "description": "This commentary addresses concerns regarding the resilience of power grids that rely heavily on renewable generation, highlighted by recent events like the 2025 Iberian blackout. The paper argues that integrating renewable energy sources can enhance grid stability beyond just achieving decarbonizati",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "url": "https://jackman993.github.io/paperdeck/arxiv-green-grid-stability/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jackman993.github.io/paperdeck/arxiv-green-grid-stability/"
+  },
+  "datePublished": "2026-06-22",
+  "dateModified": "2026-07-28",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Wang, Yiming"
+    },
+    {
+      "@type": "Person",
+      "name": "Montanari, Arthur N."
+    },
+    {
+      "@type": "Person",
+      "name": "Motter, Adilson E."
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    }
+  },
+  "editor": {
+    "@type": "Organization",
+    "name": "PaperDeck",
+    "url": "https://jackman993.github.io/paperdeck/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
+    },
+    "description": "Compiled this editorial research brief from the primary scholarly source; not the original paper author."
+  },
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Renewable energy",
+      "sameAs": "https://en.wikipedia.org/wiki/Renewable_energy"
+    },
+    {
+      "@type": "Thing",
+      "name": "Grid inertia",
+      "sameAs": "https://en.wikipedia.org/wiki/Inertia_(energy_markets)"
+    },
+    {
+      "@type": "Thing",
+      "name": "Electric power system",
+      "sameAs": "https://en.wikipedia.org/wiki/Electric_power_system"
+    },
+    {
+      "@type": "Thing",
+      "name": "Rethinking the green power grid for stability, not just for climate"
+    }
+  ],
+  "isBasedOn": {
+    "@type": "ScholarlyArticle",
+    "name": "Rethinking the green power grid for stability, not just for climate",
+    "url": "https://arxiv.org/abs/2606.23805",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Wang, Yiming"
+      },
+      {
+        "@type": "Person",
+        "name": "Montanari, Arthur N."
+      },
+      {
+        "@type": "Person",
+        "name": "Motter, Adilson E."
+      }
+    ],
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arXiv.2606.23805"
+    },
+    "sameAs": "https://doi.org/10.48550/arXiv.2606.23805"
+  },
+  "keywords": [
+    "green power grid",
+    "renewable generation",
+    "grid stability",
+    "synthetic inertia",
+    "Iberian blackout",
+    "grid resilience",
+    "power grid",
+    "arXiv preprint"
+  ],
+  "creativeWorkStatus": "Published",
+  "abstract": "This commentary addresses concerns regarding the resilience of power grids that rely heavily on renewable generation, highlighted by recent events like the 2025 Iberian blackout. The paper argues that integrating renewable energy sources can enhance grid stability beyond just achieving decarbonization goals. It posits that this transition is viable because rapid advancements in energy storage and power electronics enable new methods for strengthening system resilience.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.48550/arXiv.2606.23805"
+  },
+  "sameAs": "https://doi.org/10.48550/arXiv.2606.23805",
+  "image": "https://jackman993.github.io/paperdeck/arxiv-green-grid-stability/figure.png"
+}
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <article class="sheet">
+      <p class="brand">PaperDeck · Research brief</p>
+      <h1>Grid Stability in Renewable Power Systems</h1>
+      <p class="subtitle">Achieving resilience through synthetic inertia and advanced control</p>
+
+      <section class="source" aria-label="Source attribution">
+        <div><strong>Document:</strong> Rethinking the green power grid for stability, not just for climate</div>
+        <div><strong>Source organization:</strong> arXiv</div>
+        <div><strong>Type:</strong> arxiv</div>
+        <div><strong>Primary source:</strong> <a href="https://arxiv.org/abs/2606.23805" rel="noopener" target="_blank">https://arxiv.org/abs/2606.23805</a></div>
+        <div><strong>DOI:</strong> <a href="https://doi.org/10.48550/arXiv.2606.23805" rel="noopener" target="_blank">10.48550/arXiv.2606.23805</a></div>
+        <div><strong>Brief author:</strong> Primary-source authors (see arXiv / citation meta)</div>
+        <div><strong>Published:</strong> 2026-06-22</div>
+      </section>
+
+      <figure class="hero-figure"><img src="./figure.png" alt="Refer to caption" loading="lazy" decoding="async" /><figcaption>Fig. 1: Overview of the 2025 Iberian blackout. (A) Timeline of major events leading up to the blackout. The initial generation outages were triggered by voltage instabilities, after which frequency disturbances rapidly propagated throughout. <a href="https://arxiv.org/html/2606.23805v1/Fig_new/Fig_flowchart.png" rel="noopener" target="_blank">Original figure</a> Figure from the arXiv preprint; © the paper authors. Reproduced here for editorial research brief commentary. PaperDeck is not the original publisher.</figcaption></figure>
+
+      <h2>Summary</h2>
+      <p>This commentary addresses concerns regarding the resilience of power grids that rely heavily on renewable generation, highlighted by recent events like the 2025 Iberian blackout. The paper argues that integrating renewable energy sources can enhance grid stability beyond just achieving decarbonization goals. It posits that this transition is viable because rapid advancements in energy storage and power electronics enable new methods for strengthening system resilience.</p>
+
+      <h2>Key points</h2>
+      <ul class="points"><li>Renewable generation can strengthen grid stability</li><li>Stability requires synthetic inertia and advanced inverter-based control</li><li>Coordinated transmission planning is essential for resilience</li><li>Advances in energy storage and power electronics make the transition viable</li></ul>
+
+      <h2>Framework / method</h2>
+      <p>The source provides an argument and commentary rather than a formal mathematical model or experimental methodology. The core framework proposed involves leveraging synthetic inertia, implementing advanced inverter-based control strategies, and executing coordinated transmission planning to enhance grid stability in high-renewable environments. This approach is supported by the recent technological progress in power electronics and energy storage.</p>
+
+      <div class="matters">
+        <h2 style="margin-top:0">Why it matters</h2>
+        <p style="margin-bottom:0">The focus shifts from solely addressing climate goals to ensuring operational stability of modern power grids. Events like the 2025 Iberian blackout underscore the critical need for resilient infrastructure capable of handling high shares of renewable generation. By focusing on stability mechanisms—such as synthetic inertia and sophisticated control systems—grid operators can manage intermittency effectively, thereby improving overall system reliability and resilience.</p>
+      </div>
+
+      <h2>Limits</h2>
+      <p>This document is a commentary arguing for theoretical approaches rather than presenting empirical data or specific operational models. The claims are based on the potential benefits derived from recent technological advances in power electronics and energy storage, requiring further validation through detailed simulation or field testing.</p>
+
+      <h2>Audience</h2>
+      <p>If you are an electrical engineer or power systems planner, this brief outlines the theoretical necessity for stability-focused grid design.</p>
+
+      <p class="footer">PaperDeck research brief · primary scholarly source attributed above · not affiliated with the authors</p>
+    </article>
+  </main>
+</body>
+</html>
