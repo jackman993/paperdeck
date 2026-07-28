@@ -3,17 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>CHATREPORT：透過大型語言模型民主化永續發展揭露分析</title>
-  <meta name="description" content="面對氣候變遷，企業的可持續營運措施是否足夠實質？答案隱藏在龐大且複雜的企業永續報告中。由於這些報告的資訊量巨大和複雜性高，傳統的人類分析成本高昂，導致缺乏透明度。本文提出ChatReport，一個新穎的基於大型語言模型（LLM）的系統，旨在自動化企業永續報告的分析，以賦予利害關係人更廣泛的洞察力。該方法透過確保答案可追" />
+  <title>CHATREPORT: Democratizing Sustainability Disclosure Analysis</title>
+  <meta name="description" content="Corporate sustainability reports are dense and complex, making human analysis costly and leading to a lack of transparency. This paper introduces ChatReport, a " />
   <meta name="robots" content="index, follow" />
-  <meta name="keywords" content="ESG, sustainability, sustainable development, climate finance, sustainable finance, climate disclosure, environmental reporting, PaperDeck fair brief, scholarly preprint, climate NLP, sustainability disclosure, machine learning for ESG, arXiv, LLM analysis of sustainability reports, ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs, arXiv preprint, open-access research brief" />
+  <meta name="keywords" content="ChatReport, large language model, disclosure analysis, corporate reporting, answer traceability, report automation, stakeholder analysis, LLM, arXiv preprint" />
   <link rel="canonical" href="https://jackman993.github.io/paperdeck/arxiv-chatreport/" />
-  <meta name="citation_title" content="ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs" />
+  <meta name="citation_title" content="CHATREPORT: Democratizing Sustainability Disclosure Analysis through LLM-based Tools" />
+  <meta name="citation_author" content="Ni, Jingwei" />
+  <meta name="citation_author" content="Bingler, Julia" />
+  <meta name="citation_author" content="Colesanti-Senni, Chiara" />
+  <meta name="citation_author" content="Kraus, Mathias" />
+  <meta name="citation_author" content="Gostlow, Glen" />
+  <meta name="citation_author" content="Schimanski, Tobias" />
+  <meta name="citation_author" content="Stammbach, Dominik" />
+  <meta name="citation_author" content="Vaghefi, Saeid Ashraf" />
+  <meta name="citation_author" content="Wang, Qian" />
+  <meta name="citation_author" content="Webersinke, Nicolas" />
+  <meta name="citation_author" content="Wekhof, Tobias" />
+  <meta name="citation_author" content="Yu, Tingyu" />
+  <meta name="citation_author" content="Leippold, Markus" />
   <meta name="citation_technical_report_institution" content="arXiv" />
   <meta name="citation_arxiv_id" content="2307.15770" />
   <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2307.15770.pdf" />
   <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2307.15770" />
-  <meta name="citation_publication_date" content="2023" />
+  <meta name="citation_publication_date" content="2023/07/28" />
+  <meta name="citation_online_date" content="2023/07/28" />
   <meta name="citation_doi" content="10.48550/arXiv.2307.15770" />
   <style>
     :root {
@@ -106,6 +120,30 @@
       font-size: 0.8rem;
       color: var(--muted);
     }
+    .hero-figure {
+      margin: 0 0 1.35rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      overflow: hidden;
+    }
+    .hero-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 22rem;
+      object-fit: cover;
+    }
+    .hero-figure figcaption {
+      margin: 0;
+      padding: 0.65rem 0.75rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: #f7faf7;
+    }
+    .hero-figure a { color: var(--brand); }
     @media (min-width: 720px) {
       .wrap { padding: 1.75rem 1rem 2.5rem; }
       .sheet { padding: 1.75rem 1.85rem 2rem; }
@@ -115,9 +153,9 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "headline": "CHATREPORT：透過大型語言模型民主化永續發展揭露分析",
-  "alternativeHeadline": "利用LLM自動化企業永續報告的分析，提升決策透明度",
-  "description": "面對氣候變遷，企業的可持續營運措施是否足夠實質？答案隱藏在龐大且複雜的企業永續報告中。由於這些報告的資訊量巨大和複雜性高，傳統的人類分析成本高昂，導致缺乏透明度。本文提出ChatReport，一個新穎的基於大型語言模型（LLM）的系統，旨在自動化企業永續報告的分析，以賦予利害關係人更廣泛的洞察力。該方法透過確保答案可追溯性來減少幻覺風險，並積極納入領域專家的參與，解決現有分析工具面臨的挑戰。",
+  "headline": "CHATREPORT: Democratizing Sustainability Disclosure Analysis",
+  "alternativeHeadline": "Using LLMs to automate and enhance analysis of corporate sustainability reports",
+  "description": "Corporate sustainability reports are dense and complex, making human analysis costly and leading to a lack of transparency. This paper introduces ChatReport, a novel LLM-based system designed to democratize the analysis of these reports for stakeholders. The system addresses key challenges in AI app",
   "inLanguage": "en",
   "isAccessibleForFree": true,
   "url": "https://jackman993.github.io/paperdeck/arxiv-chatreport/",
@@ -125,13 +163,62 @@
     "@type": "WebPage",
     "@id": "https://jackman993.github.io/paperdeck/arxiv-chatreport/"
   },
-  "datePublished": "2026-07-26",
-  "dateModified": "2026-07-26",
-  "author": {
-    "@type": "Organization",
-    "name": "Primary-source authors (see arXiv record)",
-    "url": "https://arxiv.org/abs/2307.15770"
-  },
+  "datePublished": "2023-07-28",
+  "dateModified": "2026-07-28",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ni, Jingwei"
+    },
+    {
+      "@type": "Person",
+      "name": "Bingler, Julia"
+    },
+    {
+      "@type": "Person",
+      "name": "Colesanti-Senni, Chiara"
+    },
+    {
+      "@type": "Person",
+      "name": "Kraus, Mathias"
+    },
+    {
+      "@type": "Person",
+      "name": "Gostlow, Glen"
+    },
+    {
+      "@type": "Person",
+      "name": "Schimanski, Tobias"
+    },
+    {
+      "@type": "Person",
+      "name": "Stammbach, Dominik"
+    },
+    {
+      "@type": "Person",
+      "name": "Vaghefi, Saeid Ashraf"
+    },
+    {
+      "@type": "Person",
+      "name": "Wang, Qian"
+    },
+    {
+      "@type": "Person",
+      "name": "Webersinke, Nicolas"
+    },
+    {
+      "@type": "Person",
+      "name": "Wekhof, Tobias"
+    },
+    {
+      "@type": "Person",
+      "name": "Yu, Tingyu"
+    },
+    {
+      "@type": "Person",
+      "name": "Leippold, Markus"
+    }
+  ],
   "publisher": {
     "@type": "Organization",
     "name": "PaperDeck",
@@ -149,28 +236,87 @@
       "@type": "ImageObject",
       "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
     },
-    "description": "Compiled this editorial fair brief from the primary source; not the original content author."
+    "description": "Compiled this editorial research brief from the primary scholarly source; not the original paper author."
   },
   "about": [
     {
-      "@type": "Organization",
-      "name": "arXiv",
-      "url": "https://arxiv.org/"
+      "@type": "Thing",
+      "name": "Large language model",
+      "sameAs": "https://en.wikipedia.org/wiki/Large_language_model"
     },
     {
       "@type": "Thing",
-      "name": "ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs"
+      "name": "Corporate sustainability",
+      "sameAs": "https://en.wikipedia.org/wiki/Corporate_sustainability"
+    },
+    {
+      "@type": "Thing",
+      "name": "Climate disclosure",
+      "sameAs": "https://en.wikipedia.org/wiki/Climate_disclosure"
+    },
+    {
+      "@type": "Thing",
+      "name": "CHATREPORT: Democratizing Sustainability Disclosure Analysis through LLM-based Tools"
     }
   ],
   "isBasedOn": {
     "@type": "ScholarlyArticle",
-    "name": "ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs",
+    "name": "CHATREPORT: Democratizing Sustainability Disclosure Analysis through LLM-based Tools",
     "url": "https://arxiv.org/abs/2307.15770",
-    "publisher": {
-      "@type": "Organization",
-      "name": "arXiv",
-      "url": "https://arxiv.org/"
-    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Ni, Jingwei"
+      },
+      {
+        "@type": "Person",
+        "name": "Bingler, Julia"
+      },
+      {
+        "@type": "Person",
+        "name": "Colesanti-Senni, Chiara"
+      },
+      {
+        "@type": "Person",
+        "name": "Kraus, Mathias"
+      },
+      {
+        "@type": "Person",
+        "name": "Gostlow, Glen"
+      },
+      {
+        "@type": "Person",
+        "name": "Schimanski, Tobias"
+      },
+      {
+        "@type": "Person",
+        "name": "Stammbach, Dominik"
+      },
+      {
+        "@type": "Person",
+        "name": "Vaghefi, Saeid Ashraf"
+      },
+      {
+        "@type": "Person",
+        "name": "Wang, Qian"
+      },
+      {
+        "@type": "Person",
+        "name": "Webersinke, Nicolas"
+      },
+      {
+        "@type": "Person",
+        "name": "Wekhof, Tobias"
+      },
+      {
+        "@type": "Person",
+        "name": "Yu, Tingyu"
+      },
+      {
+        "@type": "Person",
+        "name": "Leippold, Markus"
+      }
+    ],
     "identifier": {
       "@type": "PropertyValue",
       "propertyID": "DOI",
@@ -179,75 +325,69 @@
     "sameAs": "https://doi.org/10.48550/arXiv.2307.15770"
   },
   "keywords": [
-    "ESG",
-    "sustainability",
-    "sustainable development",
-    "climate finance",
-    "sustainable finance",
-    "climate disclosure",
-    "environmental reporting",
-    "PaperDeck fair brief",
-    "scholarly preprint",
-    "climate NLP",
-    "sustainability disclosure",
-    "machine learning for ESG",
-    "arXiv",
-    "LLM analysis of sustainability reports",
-    "ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs",
-    "arXiv preprint",
-    "open-access research brief"
+    "ChatReport",
+    "large language model",
+    "disclosure analysis",
+    "corporate reporting",
+    "answer traceability",
+    "report automation",
+    "stakeholder analysis",
+    "LLM",
+    "arXiv preprint"
   ],
   "creativeWorkStatus": "Published",
-  "abstract": "面對氣候變遷，企業的可持續營運措施是否足夠實質？答案隱藏在龐大且複雜的企業永續報告中。由於這些報告的資訊量巨大和複雜性高，傳統的人類分析成本高昂，導致缺乏透明度。本文提出ChatReport，一個新穎的基於大型語言模型（LLM）的系統，旨在自動化企業永續報告的分析，以賦予利害關係人更廣泛的洞察力。該方法透過確保答案可追溯性來減少幻覺風險，並積極納入領域專家的參與，解決現有分析工具面臨的挑戰。",
+  "abstract": "Corporate sustainability reports are dense and complex, making human analysis costly and leading to a lack of transparency. This paper introduces ChatReport, a novel LLM-based system designed to democratize the analysis of these reports for stakeholders. The system addresses key challenges in AI application by ensuring traceability to mitigate hallucination and actively involving domain experts throughout the development process. The authors make their methodology, annotated datasets, and generated analyses from 1015 reports publicly available.",
   "identifier": {
     "@type": "PropertyValue",
     "propertyID": "DOI",
     "value": "10.48550/arXiv.2307.15770"
   },
-  "sameAs": "https://doi.org/10.48550/arXiv.2307.15770"
+  "sameAs": "https://doi.org/10.48550/arXiv.2307.15770",
+  "image": "https://jackman993.github.io/paperdeck/arxiv-chatreport/figure.png"
 }
   </script>
 </head>
 <body>
   <main class="wrap">
     <article class="sheet">
-      <p class="brand">PaperDeck · Fair brief</p>
-      <h1>CHATREPORT：透過大型語言模型民主化永續發展揭露分析</h1>
-      <p class="subtitle">利用LLM自動化企業永續報告的分析，提升決策透明度</p>
+      <p class="brand">PaperDeck · Research brief</p>
+      <h1>CHATREPORT: Democratizing Sustainability Disclosure Analysis</h1>
+      <p class="subtitle">Using LLMs to automate and enhance analysis of corporate sustainability reports</p>
 
       <section class="source" aria-label="Source attribution">
-        <div><strong>Document:</strong> ChatReport: Democratizing Sustainability Disclosure Analysis with LLMs</div>
+        <div><strong>Document:</strong> CHATREPORT: Democratizing Sustainability Disclosure Analysis through LLM-based Tools</div>
         <div><strong>Source organization:</strong> arXiv</div>
         <div><strong>Type:</strong> arxiv</div>
         <div><strong>Primary source:</strong> <a href="https://arxiv.org/abs/2307.15770" rel="noopener" target="_blank">https://arxiv.org/abs/2307.15770</a></div>
         <div><strong>DOI:</strong> <a href="https://doi.org/10.48550/arXiv.2307.15770" rel="noopener" target="_blank">10.48550/arXiv.2307.15770</a></div>
-        <div><strong>Brief compiled by:</strong> PaperDeck (editorial fair brief; not the original publisher)</div>
-        <div><strong>Retrieved:</strong> 2026-07-26</div>
+        <div><strong>Brief author:</strong> Primary-source authors (see arXiv / citation meta)</div>
+        <div><strong>Published:</strong> 2023-07-28</div>
       </section>
 
+      <figure class="hero-figure"><img src="./figure.png" alt="Refer to caption" loading="lazy" decoding="async" /><figcaption>Figure 1: chatReport Pipeline. <a href="https://ar5iv.org/html/2307.15770/assets/x1.png" rel="noopener" target="_blank">Original figure</a> Figure from the arXiv preprint; © the paper authors. Reproduced here for editorial research brief commentary. PaperDeck is not the original publisher.</figcaption></figure>
+
       <h2>Summary</h2>
-      <p>面對氣候變遷，企業的可持續營運措施是否足夠實質？答案隱藏在龐大且複雜的企業永續報告中。由於這些報告的資訊量巨大和複雜性高，傳統的人類分析成本高昂，導致缺乏透明度。本文提出ChatReport，一個新穎的基於大型語言模型（LLM）的系統，旨在自動化企業永續報告的分析，以賦予利害關係人更廣泛的洞察力。該方法透過確保答案可追溯性來減少幻覺風險，並積極納入領域專家的參與，解決現有分析工具面臨的挑戰。</p>
+      <p>Corporate sustainability reports are dense and complex, making human analysis costly and leading to a lack of transparency. This paper introduces ChatReport, a novel LLM-based system designed to democratize the analysis of these reports for stakeholders. The system addresses key challenges in AI application by ensuring traceability to mitigate hallucination and actively involving domain experts throughout the development process. The authors make their methodology, annotated datasets, and generated analyses from 1015 reports publicly available.</p>
 
       <h2>Key points</h2>
-      <ul class="points"><li>ChatReport是一個基於LLM的系統，用於自動化企業永續報告的分析</li><li>旨在解決因報告複雜性導致的資訊不透明問題</li><li>透過使分析結果可追溯性來減少大型語言模型的幻覺風險</li><li>在開發過程中積極納入領域專家的參與。</li></ul>
+      <ul class="points"><li>ChatReport automates the analysis of corporate sustainability reports using Large Language Models (LLMs)</li><li>It addresses LLM challenges by ensuring traceable answers to reduce hallucination</li><li>It incorporates domain experts into the development loop for improved accuracy</li><li>The methodology, datasets, and analyses are publicly released</li></ul>
 
       <h2>Framework / method</h2>
-      <p>ChatReport是一個新穎的LLM系統，用於自動化企業永續報告的分析。該方法的核心在於利用LLM的能力來處理和分析大量、資訊密集的企業永續報告。為克服現有AI工具面臨的挑戰（如幻覺和專家參與不足），該方法專注於讓分析結果可追溯，並將領域專家納入開發循環中進行迭代優化。</p>
+      <p>ChatReport is an LLM-based system developed to automate the analysis of corporate sustainability reports. The methodology focuses on mitigating common LLM issues by making analytical answers traceable, thereby reducing the risk of hallucination. Furthermore, the development process actively involves domain experts to ensure the tools accurately reflect complex sustainability data and reporting requirements.</p>
 
       <div class="matters">
         <h2 style="margin-top:0">Why it matters</h2>
-        <p style="margin-bottom:0">在ESG實務中，企業永續報告是評估其氣候風險、社會影響和治理績效的關鍵資訊來源。透過利用LLM技術來民主化這些報告的分析，可以大幅降低分析成本，讓更多利害關係人能夠高效地獲取並理解複雜的數據。這有助於推動決策者基於更全面、更透明的證據做出關於氣候行動和永續發展的決策。</p>
+        <p style="margin-bottom:0">The research addresses the difficulty stakeholders face in accessing and understanding crucial corporate sustainability information. By democratizing this analysis through automated LLM tools, the work promotes greater transparency in corporate operations. This approach allows a wider range of entities to analyze complex disclosures at scale, potentially fostering more informed decision-making regarding corporate environmental and social performance.</p>
       </div>
 
       <h2>Limits</h2>
-      <p>研究指出，開發此類工具面臨挑戰，主要包括大型語言模型的幻覺問題，以及將領域專家納入AI開發流程中的效率問題。儘管ChatReport試圖透過可追溯性和專家參與來緩解這些問題，但其有效性仍需進一步驗證。</p>
+      <p>The paper acknowledges inherent challenges in developing such systems, specifically the risk of LLM hallucination and the inefficiency associated with integrating domain experts into the AI development loop. The effectiveness of the system relies on the successful implementation of traceability mechanisms and expert involvement to manage these risks effectively.</p>
 
       <h2>Audience</h2>
-      <p>如果你正在關心如何利用AI技術提升ESG報告的分析效率與透明度</p>
+      <p>If you are a researcher or stakeholder interested in leveraging AI for transparency in corporate sustainability reporting, this work provides a framework for analysis.</p>
 
-      <p class="footer">PaperDeck fair brief · primary source attributed above · not affiliated with the source organization</p>
+      <p class="footer">PaperDeck research brief · primary scholarly source attributed above · not affiliated with the authors</p>
     </article>
   </main>
-  <!-- generator=gemma4:e2b; generated=2026-07-26; mode=fair; do-not-index-as-content -->
 </body>
 </html>

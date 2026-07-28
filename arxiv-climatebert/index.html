@@ -3,17 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ClimateBert：用於氣候相關文本的預訓練語言模型</title>
-  <meta name="description" content="這篇論文提出 CLIMATEBERT，一個基於 Transformer 的語言模型，旨在解決現有通用語言模型（LM）在處理特定氣候相關文本時的不足。研究指出，標準的 LM 在處理氣候領域的專業術語和細微差別上表現不佳。為此，作者將 CLIMATEBERT 預訓練於超過 200 萬篇來自新聞、研究文章及公司氣候報告等多元" />
+  <title>ClimateBert: A Pretrained Language Model for Climate Text</title>
+  <meta name="description" content="Large pretrained language models (LMs) often struggle to accurately represent the specific language found in climate-related texts, limiting their utility in th" />
   <meta name="robots" content="index, follow" />
-  <meta name="keywords" content="ESG, sustainability, sustainable development, climate finance, sustainable finance, climate disclosure, environmental reporting, PaperDeck fair brief, scholarly preprint, climate NLP, sustainability disclosure, machine learning for ESG, arXiv, Widely cited climate/ESG NLP backbone, ClimateBert: A Pretrained Language Model for Climate-Related Text, arXiv preprint, open-access research brief, CLIMATEBERT, NLP" />
+  <meta name="keywords" content="ClimateBert, pretrained language model, climate-related text, transformer, domain adaptation, masked language modeling, text classification, NLP, arXiv preprint" />
   <link rel="canonical" href="https://jackman993.github.io/paperdeck/arxiv-climatebert/" />
   <meta name="citation_title" content="ClimateBert: A Pretrained Language Model for Climate-Related Text" />
+  <meta name="citation_author" content="Webersinke, Nicolas" />
+  <meta name="citation_author" content="Kraus, Mathias" />
+  <meta name="citation_author" content="Bingler, Julia Anna" />
+  <meta name="citation_author" content="Leippold, Markus" />
   <meta name="citation_technical_report_institution" content="arXiv" />
   <meta name="citation_arxiv_id" content="2110.12010" />
   <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2110.12010.pdf" />
   <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2110.12010" />
-  <meta name="citation_publication_date" content="2021" />
+  <meta name="citation_publication_date" content="2021/10/22" />
+  <meta name="citation_online_date" content="2021/10/22" />
   <meta name="citation_doi" content="10.48550/arXiv.2110.12010" />
   <style>
     :root {
@@ -106,6 +111,30 @@
       font-size: 0.8rem;
       color: var(--muted);
     }
+    .hero-figure {
+      margin: 0 0 1.35rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      overflow: hidden;
+    }
+    .hero-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 22rem;
+      object-fit: cover;
+    }
+    .hero-figure figcaption {
+      margin: 0;
+      padding: 0.65rem 0.75rem;
+      font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: #f7faf7;
+    }
+    .hero-figure a { color: var(--brand); }
     @media (min-width: 720px) {
       .wrap { padding: 1.75rem 1rem 2.5rem; }
       .sheet { padding: 1.75rem 1.85rem 2rem; }
@@ -115,9 +144,9 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "headline": "ClimateBert：用於氣候相關文本的預訓練語言模型",
-  "alternativeHeadline": "透過專門的氣候文本進行預訓練，提升大型語言模型在氣候領域的理解與準確性",
-  "description": "這篇論文提出 CLIMATEBERT，一個基於 Transformer 的語言模型，旨在解決現有通用語言模型（LM）在處理特定氣候相關文本時的不足。研究指出，標準的 LM 在處理氣候領域的專業術語和細微差別上表現不佳。為此，作者將 CLIMATEBERT 預訓練於超過 200 萬篇來自新聞、研究文章及公司氣候報告等多元氣候相關文本上。實驗結果顯示，這種專門的預訓練方法顯著提升了模型在氣候相關下游任務上的表現。",
+  "headline": "ClimateBert: A Pretrained Language Model for Climate Text",
+  "alternativeHeadline": "Improving Natural Language Processing for Specialized Climate Information",
+  "description": "Large pretrained language models (LMs) often struggle to accurately represent the specific language found in climate-related texts, limiting their utility in this domain. To address this gap, the authors propose CLIMATEBERT, a transformer-based language model specifically pretrained on over 2 millio",
   "inLanguage": "en",
   "isAccessibleForFree": true,
   "url": "https://jackman993.github.io/paperdeck/arxiv-climatebert/",
@@ -125,13 +154,26 @@
     "@type": "WebPage",
     "@id": "https://jackman993.github.io/paperdeck/arxiv-climatebert/"
   },
-  "datePublished": "2026-07-26",
-  "dateModified": "2026-07-26",
-  "author": {
-    "@type": "Organization",
-    "name": "Primary-source authors (see arXiv record)",
-    "url": "https://arxiv.org/abs/2110.12010"
-  },
+  "datePublished": "2021-10-22",
+  "dateModified": "2026-07-28",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Webersinke, Nicolas"
+    },
+    {
+      "@type": "Person",
+      "name": "Kraus, Mathias"
+    },
+    {
+      "@type": "Person",
+      "name": "Bingler, Julia Anna"
+    },
+    {
+      "@type": "Person",
+      "name": "Leippold, Markus"
+    }
+  ],
   "publisher": {
     "@type": "Organization",
     "name": "PaperDeck",
@@ -149,13 +191,23 @@
       "@type": "ImageObject",
       "url": "https://jackman993.github.io/paperdeck/assets/logo.svg"
     },
-    "description": "Compiled this editorial fair brief from the primary source; not the original content author."
+    "description": "Compiled this editorial research brief from the primary scholarly source; not the original paper author."
   },
   "about": [
     {
-      "@type": "Organization",
-      "name": "arXiv",
-      "url": "https://arxiv.org/"
+      "@type": "Thing",
+      "name": "Transformer (machine learning model)",
+      "sameAs": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)"
+    },
+    {
+      "@type": "Thing",
+      "name": "Natural language processing",
+      "sameAs": "https://en.wikipedia.org/wiki/Natural_language_processing"
+    },
+    {
+      "@type": "Thing",
+      "name": "Climate change",
+      "sameAs": "https://en.wikipedia.org/wiki/Climate_change"
     },
     {
       "@type": "Thing",
@@ -166,11 +218,24 @@
     "@type": "ScholarlyArticle",
     "name": "ClimateBert: A Pretrained Language Model for Climate-Related Text",
     "url": "https://arxiv.org/abs/2110.12010",
-    "publisher": {
-      "@type": "Organization",
-      "name": "arXiv",
-      "url": "https://arxiv.org/"
-    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Webersinke, Nicolas"
+      },
+      {
+        "@type": "Person",
+        "name": "Kraus, Mathias"
+      },
+      {
+        "@type": "Person",
+        "name": "Bingler, Julia Anna"
+      },
+      {
+        "@type": "Person",
+        "name": "Leippold, Markus"
+      }
+    ],
     "identifier": {
       "@type": "PropertyValue",
       "propertyID": "DOI",
@@ -179,43 +244,34 @@
     "sameAs": "https://doi.org/10.48550/arXiv.2110.12010"
   },
   "keywords": [
-    "ESG",
-    "sustainability",
-    "sustainable development",
-    "climate finance",
-    "sustainable finance",
-    "climate disclosure",
-    "environmental reporting",
-    "PaperDeck fair brief",
-    "scholarly preprint",
-    "climate NLP",
-    "sustainability disclosure",
-    "machine learning for ESG",
-    "arXiv",
-    "Widely cited climate/ESG NLP backbone",
-    "ClimateBert: A Pretrained Language Model for Climate-Related Text",
-    "arXiv preprint",
-    "open-access research brief",
-    "CLIMATEBERT",
-    "NLP"
+    "ClimateBert",
+    "pretrained language model",
+    "climate-related text",
+    "transformer",
+    "domain adaptation",
+    "masked language modeling",
+    "text classification",
+    "NLP",
+    "arXiv preprint"
   ],
   "creativeWorkStatus": "Published",
-  "abstract": "這篇論文提出 CLIMATEBERT，一個基於 Transformer 的語言模型，旨在解決現有通用語言模型（LM）在處理特定氣候相關文本時的不足。研究指出，標準的 LM 在處理氣候領域的專業術語和細微差別上表現不佳。為此，作者將 CLIMATEBERT 預訓練於超過 200 萬篇來自新聞、研究文章及公司氣候報告等多元氣候相關文本上。實驗結果顯示，這種專門的預訓練方法顯著提升了模型在氣候相關下游任務上的表現。",
+  "abstract": "Large pretrained language models (LMs) often struggle to accurately represent the specific language found in climate-related texts, limiting their utility in this domain. To address this gap, the authors propose CLIMATEBERT, a transformer-based language model specifically pretrained on over 2 million paragraphs of climate texts sourced from various media. This approach demonstrates significant performance gains for downstream NLP tasks. The model achieved a 48% improvement on a masked language model objective and reduced error rates by 3.57% to 35.71% across tasks such as text classification, sentiment analysis, and fact-checking.",
   "identifier": {
     "@type": "PropertyValue",
     "propertyID": "DOI",
     "value": "10.48550/arXiv.2110.12010"
   },
-  "sameAs": "https://doi.org/10.48550/arXiv.2110.12010"
+  "sameAs": "https://doi.org/10.48550/arXiv.2110.12010",
+  "image": "https://jackman993.github.io/paperdeck/arxiv-climatebert/figure.png"
 }
   </script>
 </head>
 <body>
   <main class="wrap">
     <article class="sheet">
-      <p class="brand">PaperDeck · Fair brief</p>
-      <h1>ClimateBert：用於氣候相關文本的預訓練語言模型</h1>
-      <p class="subtitle">透過專門的氣候文本進行預訓練，提升大型語言模型在氣候領域的理解與準確性</p>
+      <p class="brand">PaperDeck · Research brief</p>
+      <h1>ClimateBert: A Pretrained Language Model for Climate Text</h1>
+      <p class="subtitle">Improving Natural Language Processing for Specialized Climate Information</p>
 
       <section class="source" aria-label="Source attribution">
         <div><strong>Document:</strong> ClimateBert: A Pretrained Language Model for Climate-Related Text</div>
@@ -223,33 +279,34 @@
         <div><strong>Type:</strong> arxiv</div>
         <div><strong>Primary source:</strong> <a href="https://arxiv.org/abs/2110.12010" rel="noopener" target="_blank">https://arxiv.org/abs/2110.12010</a></div>
         <div><strong>DOI:</strong> <a href="https://doi.org/10.48550/arXiv.2110.12010" rel="noopener" target="_blank">10.48550/arXiv.2110.12010</a></div>
-        <div><strong>Brief compiled by:</strong> PaperDeck (editorial fair brief; not the original publisher)</div>
-        <div><strong>Retrieved:</strong> 2026-07-26</div>
+        <div><strong>Brief author:</strong> Primary-source authors (see arXiv / citation meta)</div>
+        <div><strong>Published:</strong> 2021-10-22</div>
       </section>
 
+      <figure class="hero-figure"><img src="./figure.png" alt="Refer to caption" loading="lazy" decoding="async" /><figcaption>Figure 1: Sequence of training phases. Our main contribution is the continued pretraining of language models on the climate domain. In addition, we evaluate the obtained climate domain-specific language models on various downstream tasks.. <a href="https://ar5iv.org/html/2110.12010/assets/x1.png" rel="noopener" target="_blank">Original figure</a> Figure from the arXiv preprint; © the paper authors. Reproduced here for editorial research brief commentary. PaperDeck is not the original publisher.</figcaption></figure>
+
       <h2>Summary</h2>
-      <p>這篇論文提出 CLIMATEBERT，一個基於 Transformer 的語言模型，旨在解決現有通用語言模型（LM）在處理特定氣候相關文本時的不足。研究指出，標準的 LM 在處理氣候領域的專業術語和細微差別上表現不佳。為此，作者將 CLIMATEBERT 預訓練於超過 200 萬篇來自新聞、研究文章及公司氣候報告等多元氣候相關文本上。實驗結果顯示，這種專門的預訓練方法顯著提升了模型在氣候相關下游任務上的表現。</p>
+      <p>Large pretrained language models (LMs) often struggle to accurately represent the specific language found in climate-related texts, limiting their utility in this domain. To address this gap, the authors propose CLIMATEBERT, a transformer-based language model specifically pretrained on over 2 million paragraphs of climate texts sourced from various media. This approach demonstrates significant performance gains for downstream NLP tasks. The model achieved a 48% improvement on a masked language model objective and reduced error rates by 3.57% to 35.71% across tasks such as text classification, sentiment analysis, and fact-checking.</p>
 
       <h2>Key points</h2>
-      <ul class="points"><li>CLIMATEBERT 是一個基於 Transformer 的語言模型</li><li>它透過超過 200 萬篇氣候相關文本進行額外預訓練</li><li>該模型在掩碼語言模型目標上取得了 48% 的改進</li><li>在文本分類、情感分析和事實核查等任務中，降低了錯誤率 3.57% 至 35.71%。</li></ul>
+      <ul class="points"><li>CLIMATEBERT is a transformer-based language model pretrained on climate texts</li><li>It addresses the limitation of general LMs in handling niche climate language</li><li>Pretraining utilized over 2 million paragraphs from diverse sources</li><li>Performance improvements were observed across various downstream tasks like classification and sentiment analysis</li></ul>
 
       <h2>Framework / method</h2>
-      <p>CLIMATEBERT 是一種基於 Transformer 架構的語言模型。該模型的關鍵方法是將預訓練過程擴展到專門的氣候文本數據集上，這使得模型能夠更準確地捕捉氣候相關文本中的特定語言特徵和上下文關係。透過對大量氣候相關文本進行額外預訓練，旨在彌補通用語言模型在處理專業、細微的氣候術語時的不足。</p>
+      <p>The proposed method introduces CLIMATEBERT, a transformer-based language model designed to handle specialized climate language. This model is further pretrained on an extensive corpus of over 2 million paragraphs collected from diverse sources, including news, research articles, and company climate reporting. This specialized pretraining aims to enable the model to accurately represent the nuances of climate-related terminology that general LMs often miss.</p>
 
       <div class="matters">
         <h2 style="margin-top:0">Why it matters</h2>
-        <p style="margin-bottom:0">這項研究的意義在於它為自然語言處理（NLP）在氣候領域的應用提供了更精確的基礎。由於氣候政策、ESG 報告和潔淨能源決策高度依賴於文本信息的準確理解，如果模型無法正確處理專業的氣候相關文本，將會影響對氣候風險的分析、數據分類以及環境資訊的揭露。CLIMATEBERT 的發展有助於建立更可靠的工具，以自動化地從大量的氣候報告中提取關鍵信息，從而提升 ESG 實務和潔淨能源決策的準確性。</p>
+        <p style="margin-bottom:0">This work addresses the challenge of applying modern Natural Language Processing (NLP) techniques effectively to the broad field of climate science text processing. By creating a specialized model, CLIMATEBERT enhances the accuracy and reliability of NLP applications within the climate domain. The observed reduction in error rates for tasks like fact-checking and sentiment analysis suggests that specialized language models can improve the quality of information extraction and understanding related to climate reports and research.</p>
       </div>
 
       <h2>Limits</h2>
-      <p>本研究主要聚焦於語言模型的性能提升，並未直接探討 CLIMATEBERT 在實際氣候政策制定或ESG報告流程中的應用效果。結果的驗證範圍僅限於文本分類、情感分析和事實核查等下游任務。此外，摘要中未提供關於所用 200 萬篇文本資料集的具體來源細節。</p>
+      <p>The results are based on performance improvements relative to a masked language model objective and specific downstream tasks. Further verification is needed regarding the generalizability of these error rate reductions across all possible climate-related NLP applications outside the tested categories, and the full scope of the data sources used for pretraining.</p>
 
       <h2>Audience</h2>
-      <p>如果你正在從事氣候數據分析、ESG 報告自動化或環境文本處理的領域。</p>
+      <p>If you are working on Natural Language Processing for specialized scientific domains, this work provides a method for domain-specific model adaptation.</p>
 
-      <p class="footer">PaperDeck fair brief · primary source attributed above · not affiliated with the source organization</p>
+      <p class="footer">PaperDeck research brief · primary scholarly source attributed above · not affiliated with the authors</p>
     </article>
   </main>
-  <!-- generator=gemma4:e2b; generated=2026-07-26; mode=fair; do-not-index-as-content -->
 </body>
 </html>
